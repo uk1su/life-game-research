@@ -1,57 +1,109 @@
-﻿# 鞫ょ虚繝ｩ繧､繝輔ご繝ｼ繝縺ｮ蜴ｳ蟇・炊隲悶・蜿榊ｿ憺溷ｺｦ隲悶・65,536繝ｫ繝ｼ繝ｫ螳・ｮ吶・螳悟・蝨ｰ蝗ｳ・・1譛ｬ譟ｱ邨ｱ蜷医Δ繝弱げ繝ｩ繝包ｼ・
+﻿# 摂動ライフゲームの厳密理論・反応速度論・65,536ルール宇宙の完全地図（11本柱統合モノグラフ）
+
 > [!IMPORTANT]
-> 譛ｬ繝｢繝弱げ繝ｩ繝輔・縲・*4縺､縺ｮ蜴ｳ蟇・焚蟄ｦ螳夂炊・亥ｮ夂炊1窶・・・*縲・*OEIS A019473 蜈ｨ1,082遞ｮ・・N=4 \dots 14$・峨・1繝薙ャ繝医・2繝薙ャ繝郁先ｧ繧ｻ繝ｳ繧ｵ繧ｹ**縲・*17遞ｮ縺ｮ謖ｯ蜍募ｭ舌・螳・ｮ呵飴縺ｮ Winfree 菴咲嶌繝ｪ繧ｻ繝・ヨ譖ｲ邱・(PRC)**縲・*20,000繧ｹ繝ｼ繝怜渚蠢懃ｶｲ縺ｨ2菴薙げ繝ｩ繧､繝繝ｼ陦晉ｪ∵妙髱｢遨・*縲・*$L=64 \dots 512$ 譛蛾剞繧ｵ繧､繧ｺ繧ｹ繧ｱ繝ｼ繝ｪ繝ｳ繧ｰ**縲√♀繧医・ **蜈ｨ 65,536 繝ｫ繝ｼ繝ｫ螳・ｮ吶・邯ｲ鄒・噪蝨ｰ蝗ｳ縺ｨ逡ｰ譏滉ｺｺ螳・ｮ呵飴繝ｻ隲也炊繧ｲ繝ｼ繝郁・蜍慕匱隕・*繧堤ｵｱ蜷医＠縺溷次闡礼皮ｩｶ蝣ｱ蜻翫〒縺吶・
+> 本モノグラフは、**5つの厳密数学定理（定理1–5）**、**OEIS A019473 全1,082種（$N=4 \dots 14$）の1ビット・2ビット耐性センサス**、**17種の振動子・宇宙船の Winfree 位相リセット曲線 (PRC)**、**20,000スープ反応網と2体グライダー衝突断面積**、**$L=64 \dots 512$ 有限サイズスケーリング**、および **全 65,536 ルール宇宙の網羅的地図と異星人宇宙船・論理ゲート自動発見**を統合した原著研究報告です。引用文献の BibTeX データベースは [`references.bib`](references.bib) に収録しています。
+
 ---
 
-## 1. 蜴ｳ蟇・焚蟄ｦ螳夂炊・亥ｮ夂炊 1窶・・峨→ OEIS A019473 蜈ｨ1,082遞ｮ繧ｻ繝ｳ繧ｵ繧ｹ
+## 1. 厳密数学定理（定理 1–4）と OEIS A019473 全1,082種センサス
 
-- **螳夂炊 1・・B0/B1$ 驍・・螳夂炊・・*・・0 \in B$ 縺ｾ縺溘・ $1 \in B$ 縺ｮ繝ｫ繝ｼ繝ｫ縺ｧ縺ｯ譛蛾剞髱呎ｭ｢迚ｩ菴薙・謖ｯ蜍募ｭ舌・荳蛻・ｭ伜惠縺励↑縺・ゅｆ縺医↓逵溽ｩｺ菫晏ｭ倥・繝代ち繝ｼ繝ｳ險ｱ螳ｹ蝙・Life-like 繝ｫ繝ｼ繝ｫ縺ｮ螳悟・螳・ｮ吶・ $0, 1 \notin B$ 縺ｮ **$2^7 \times 2^9 = 65,536$ 蛟・*縺ｫ髯仙ｮ壹＆繧後ｋ縲・- **螳夂炊 2繝ｻ3・・繧ｹ繝・ャ繝怜炎髯､繝ｻ謖ｿ蜈･閾ｪ蟾ｱ菫ｮ蠕ｩ縺ｮ蠢・ｦ∝香蛻・擅莉ｶ・・*・壻ｻｻ諢上・髱呎ｭ｢迚ｩ菴・$A$ 縺ｫ蟇ｾ縺励・繧ｹ繝・ャ繝怜炎髯､菫ｮ蠕ｩ $F(A \setminus \{x\}) = A$ 縺翫ｈ縺ｳ謖ｿ蜈･菫ｮ蠕ｩ $F(A \cup \{y\}) = A$ 縺ｮ螻謇霑大ｍ谺｡謨ｰ譚｡莉ｶ繧貞ｮ壼ｼ丞喧縲ょ・1,082遞ｮ・・N=4 \dots 14$・峨〒螳夂炊2縺ｮ荳堺ｸ閾ｴ縺ｯ **0莉ｶ**縲・- **螳夂炊 4・・00%蜊倅ｸ繧ｻ繝ｫ蜑企勁閾ｪ蟾ｱ菫ｮ蠕ｩ髱呎ｭ｢迚ｩ菴薙・荳諢乗ｧ螳夂炊・・*・壽怏髯宣撕豁｢迚ｩ菴・$A \subset \mathbb{Z}^2$ 縺後☆縺ｹ縺ｦ縺ｮ逕溘そ繝ｫ蜑企勁繧・繧ｹ繝・ャ繝励〒菫ｮ蠕ｩ縺ｧ縺阪ｋ縺ｮ縺ｯ縲・A$ 縺御ｺ偵＞縺ｫ髱槫ｹｲ貂峨↑ $2\times 2$ `Block` 縺ｮ逶ｴ蜥後〒縺ゅｋ蝣ｴ蜷医・縺ｿ・亥宍蟇・撕豁｢迚ｩ菴薙→縺励※縺ｯ **$2\times 2$ Block ($N=4$) 縺悟髪荳**・峨りｾ樊嶌鬆・怙蟆上そ繝ｫ $(0,0)$ 蜻ｨ繧翫・螻謇蛻ｶ邏・爾邏｢・・*`176,679` 繝弱・繝牙・謗｢邏｢縺ｧ蜿堺ｾ・`0`縲√し繧､繝峨ワ繝ｭ驕募渚 `0`**・峨↓繧医ｊ蜴ｳ蟇・ｨｼ譏弱＠縺溘・
-### Pillar 5 縺ｮ荳ｻ隕∫匱隕具ｼ・N=4 \dots 14$ 蜈ｨ1,082遞ｮ & $N \le 12$ 蜈ｨ223遞ｮ 2繝薙ャ繝郁先ｧ・・1. **蜑企勁閾ｪ蟾ｱ菫ｮ蠕ｩ縺ｮ $2/N$ 荳企剞蜑・*・・N \ge 8$ 縺ｫ縺翫￠繧句腰荳繧ｻ繝ｫ蜑企勁菫ｮ蠕ｩ邇・・荳企剞 $\max_{|A|=N}(\text{rep1\_del}/N)$ 縺ｯ蜴ｳ蟇・↓ $2/N$ 縺ｫ蠕薙≧・・N=8: 0.250$, $N=10: 0.200$, $N=12: 0.167$, $N=13: 0.154$, $N=14: 0.143$・峨・2. **譛蟆乗諺蜈･菫ｮ蠕ｩ繝ｻ螟壹せ繝・ャ繝嶺ｿｮ蠕ｩ**・・繧ｹ繝・ャ繝玲諺蜈･菫ｮ蠕ｩ縺ｮ譛蟆冗黄菴薙・ **$N=10$**・・OO.OO / OO.O. / ...O. / ...OO`・峨∝､壹せ繝・ャ繝怜虚逧・ｿｮ蠕ｩ縺ｮ譛蟆冗黄菴薙・ **$N=9$ 縺ｮ `hat`**・・\tau=2$ 縺ｧ蜿崎ｻ｢蠕ｩ蜈・ｼ峨ゅ＆繧峨↓ $N=14$ 縺ｧ **2遞ｮ縺ｮ譁ｰ隕丞､壹せ繝・ャ繝嶺ｿｮ蠕ｩ迚ｩ菴・*繧堤匱隕九＠縺溘・3. **2繝薙ャ繝亥酔譎りｪ､繧願ｨよｭ｣縺ｮ騾・ｻ｢迴ｾ雎｡**・啻Boat`・・N=5$・峨・ **1繝薙ャ繝郁・蟾ｱ菫ｮ蠕ｩ邇・′ 0% 縺ｧ縺ゅｋ縺ｫ繧ゅ°縺九ｏ繧峨★縲・繝薙ャ繝亥酔譎よ曹蜍輔・ 8.66%・・20/231`・峨ｒ菫ｮ蠕ｩ**縺吶ｋ・・蜑企勁・・謖ｿ蜈･縺ｮ繧ｹ繝ｯ繝・・・峨・
+Conway のライフゲーム（B3/S23）[Gardner, 1970] に微小確率のセル反転ノイズを加えた摂動系 [Vidūnas & Vaicekauskas, 2025] の極低ノイズ極限 $p \to 0^+$ を対象に、厳密静止物体データベース [OEIS A019473] に基づいて以下を定式化・証明した。
+
+- **定理 1（$B0/B1$ 還元定理）**：$0 \in B$ または $1 \in B$ のルールでは有限静止物体・振動子は一切存在しない。ゆえに真空保存・パターン許容型 Life-like ルールの完全宇宙は $0, 1 \notin B$ の **$2^7 \times 2^9 = 65,536$ 個**に限定される。
+- **定理 2・3（1ステップ削除・挿入自己修復の必要十分条件）**：任意の静止物体 $A$ に対し、1ステップ削除修復 $F(A \setminus \{x\}) = A$ および挿入修復 $F(A \cup \{y\}) = A$ の局所近傍次数条件を定式化。全1,082種（$N=4 \dots 14$）で定理2の不一致は **0件**。
+- **定理 4（100%単一セル削除自己修復静止物体の一意性定理）**：有限静止物体 $A \subset \mathbb{Z}^2$ がすべての生セル削除を1ステップで修復できるのは、$A$ が互いに非干渉な $2\times 2$ `Block` の直和である場合のみ（厳密静止物体としては **$2\times 2$ Block ($N=4$) が唯一**）。辞書順最小セル $(0,0)$ 周りの局所制約探索（**`176,679` ノード全探索で反例 `0`、サイドハロ違反 `0`**）により厳密証明した。
+
+### Pillar 5 の主要発見（$N=4 \dots 14$ 全1,082種 & $N \le 12$ 全223種 2ビット耐性）
+1. **削除自己修復の $2/N$ 上限則**：$N \ge 8$ における単一セル削除修復率の上限 $\max_{|A|=N}(\text{rep1\_del}/N)$ は厳密に $2/N$ に従う（$N=8: 0.250$, $N=10: 0.200$, $N=12: 0.167$, $N=13: 0.154$, $N=14: 0.143$）。
+2. **最小挿入修復・多ステップ修復**：1ステップ挿入修復の最小物体は **$N=10$**（`OO.OO / OO.O. / ...O. / ...OO`）、多ステップ動的修復の最小物体は **$N=9$ の `hat`**（$\tau=2$ で反転復元）。さらに $N=14$ で **2種の新規多ステップ修復物体**を発見した。
+3. **2ビット同時誤り訂正の逆転現象**：`Boat`（$N=5$）は **1ビット自己修復率が 0% であるにもかかわらず、2ビット同時摂動の 8.66%（`20/231`）を修復**する（1削除＋1挿入のスワップ）。
+
 ![Pillar 1 Strict Still-Life Robustness](../figures/fig1_still_life_robustness.png)
 ![Pillar 5 N=4..14 and 2-Bit Fault Tolerance](../figures/fig5_n15_and_2bit_fault_tolerance.png)
 
 ---
 
-## 2. Pillar 6・壽険蜍募ｭ舌・遘ｻ蜍穂ｽ薙・ Winfree 菴咲嶌繝ｪ繧ｻ繝・ヨ譖ｲ邱・(PRC)
+## 2. Pillar 6：振動子・移動体の Winfree 位相リセット曲線 (PRC)
 
-讀懆ｨｼ貂医∩ 17 遞ｮ縺ｮ蜻ｨ譛溘ヱ繧ｿ繝ｼ繝ｳ・域険蜍募ｭ・13 遞ｮ $P=2\dots 15$縲∝ｮ・ｮ呵飴 4 遞ｮ・峨・蜈ｨ菴咲嶌 1 繝薙ャ繝域曹蜍輔ｒ隧穂ｾ｡・・- **`Quadpole` (P2)** 縺ｯ 7.25% 縺ｮ閾ｪ蟾ｱ蝗槫ｾｩ邇・ｒ遉ｺ縺励√≧縺｡ **4.35% 縺碁撼繧ｼ繝ｭ菴咲嶌繧ｷ繝輔ヨ $\Delta \phi = 1$・・80ﾂｰ譎りｨ医Μ繧ｻ繝・ヨ・・* 繧貞ｼ輔″襍ｷ縺薙☆縲ＡMold` (P2) 縺ｯ 9.25% 縺ｮ邱丞屓蠕ｩ邇・ｼ育ｴ皮ｲ・4.62%・九げ繝ｩ繧､繝繝ｼ謾ｾ蜃ｺ莨ｴ縺・髪謠ｴ蝗槫ｾｩ 4.62%縲∝ｹｳ蝮・ｷｩ蜥・$\tau = 226.5$ 繧ｹ繝・ャ繝暦ｼ峨ｒ遉ｺ縺吶・- **螳・ｮ呵飴縺ｮ鬟幄｡御ｸｭ閾ｪ蟾ｱ菫ｮ蠕ｩ邇・・繧ｵ繧､繧ｺ縺ｨ縺ｨ繧ゅ↓蜊倩ｪｿ蠅怜刈縺吶ｋ**・啻Glider` ($N=5$) **1.54%** $\to$ `LWSS` ($N=9$) **7.34%** $\to$ `MWSS` ($N=11$) **7.81%** $\to$ `HWSS` ($N=13$) **8.84%**縲・
+B3/S23 の全周期普遍性（omniperiodicity）[Brown et al., 2023] を背景に、生物時計の位相応答理論 [Winfree, 2001] をセル・オートマトンの周期解へ拡張し、検証済み 17 種の周期パターン（振動子 13 種 $P=2\dots 15$、宇宙船 4 種）の全位相 1 ビット摂動を評価：
+- **`Quadpole` (P2)** は 7.25% の自己回復率を示し、うち **4.35% が非ゼロ位相シフト $\Delta \phi = 1$（180°時計リセット）** を引き起こす。`Mold` (P2) は 9.25% の総回復率（純粋 4.62%＋グライダー放出伴う支援回復 4.62%、平均緩和 $\tau = 226.5$ ステップ）を示す。
+- **宇宙船の飛行中自己修復率はサイズとともに単調増加する**：`Glider` ($N=5$) **1.54%** $\to$ `LWSS` ($N=9$) **7.34%** $\to$ `MWSS` ($N=11$) **7.81%** $\to$ `HWSS` ($N=13$) **8.84%**。
+
 ![Pillar 6 Winfree Phase Resetting](../figures/fig6_winfree_phase_resetting.png)
 
 ---
 
-## 3. Pillar 2繝ｻ3繝ｻ8・夂ｵ仙粋蜿榊ｿ憺溷ｺｦ隲悶→ $L=64 \dots 512$ 譛蛾剞繧ｵ繧､繧ｺ繧ｹ繧ｱ繝ｼ繝ｪ繝ｳ繧ｰ
+## 3. Pillar 2・3・8：結合反応速度論と $L=64 \dots 512$ 有限サイズスケーリング
 
-- **蜊伜・蟄先垓襍ｰ縺ｨ2菴薙げ繝ｩ繧､繝繝ｼ陦晉ｪ√↓繧医ｋ騾・ｻ｢**・・0,000 繧ｹ繝ｼ繝励°繧画歓蜃ｺ縺励◆荳贋ｽ・8遞ｮ縺ｮ蜊伜・蟄・繝薙ャ繝域曹蜍慕ｶｲ縺ｧ縺ｯ縲～beehive` 縺瑚ｶ・・逡瑚・蟾ｱ蠅怜ｹ・ｼ・M_{XX}=2.947, R_0^{\text{obj}}=7.474$縲￣erron窶擢robenius 蝗ｺ譛牙､ $\lambda_{\text{PF}}(0)=+90.81$・峨ｒ遉ｺ縺吶ゅ＠縺九＠荳贋ｽ・5遞ｮ縺ｮ2菴薙げ繝ｩ繧､繝繝ｼ髱槫ｼｾ諤ｧ陦晉ｪ∵妙髱｢遨・$W_{\text{inel}}$ 繧堤ｵ・∩霎ｼ繧縺ｨ縲～beehive` 縺ｯ陦晉ｪ∵凾 100% 遐ｴ螢奇ｼ郁・蟾ｱ逕滓ｮ・0%・峨＆繧後ｋ荳譁ｹ縲～block` 縺ｯ 16.7% 逕滓ｮ九☆繧九◆繧√∫ｵ仙粋邉ｻ・・\gamma=10$・峨〒縺ｯ `block` (38.2%)繝ｻ`blinker` (25.7%) 蜆ｪ菴阪・`beehive` (20.8%) 縺ｸ騾・ｻ｢縺励・256\times 256$ 繝医・繝ｩ繧ｹ螳滓ｸｬ蛟､縺ｨ謨ｴ蜷医☆繧九・- **遨ｺ髢灘渚蠢懊ヵ繝・ヨ繝励Μ繝ｳ繝医・ 49 蛟肴ｼ蟾ｮ**・・繝薙ャ繝域曹蜍輔′謗・ｼ輔☆繧句ｹｳ蝮・渚蠢憺擇遨・$A_{\text{react}}(X)$ 縺ｯ `block` 縺・**24.62 繧ｻ繝ｫ**縲～blinker` 縺・**32.92 繧ｻ繝ｫ** 縺ｧ縺ゅｋ縺ｮ縺ｫ蟇ｾ縺励～beehive` 縺ｯ **1,202.37 繧ｻ繝ｫ** 縺ｫ驕斐☆繧九・- **螟壽ｼ蟄先怏髯舌し繧､繧ｺ繧ｹ繧ｱ繝ｼ繝ｪ繝ｳ繧ｰ・・L=64, 128, 256, 512$・・*・壼ｯ・ｺｦ諢溷女邇・$\chi_\rho$ 縺ｮ繝斐・繧ｯ縺ｯ $L=64$ (`2.811`) $\to$ $L=512$ (`2.183` at $p_c \approx 7.42\times 10^{-3}$) 縺ｨ逋ｺ謨｣縺帙★譛蛾剞蛟､縺ｫ鬟ｽ蜥後＠縲・谺｡蜈・う繧ｸ繝ｳ繧ｰ蝙九・逶ｸ霆｢遘ｻ縺ｧ縺ｯ縺ｪ縺・*貊代ｉ縺九↑繧ｯ繝ｭ繧ｹ繧ｪ繝ｼ繝舌・霆｢遘ｻ**縺ｧ縺ゅｋ縺薙→繧貞ｮ溯ｨｼ縺励◆縲・L=512$ 縺ｮ讌ｵ菴弱ヮ繧､繧ｺ讌ｵ髯撰ｼ・p \le 1.5\times 10^{-6}$・峨〒縺ｯ閾ｪ辟ｶ繧｢繝・す繝･蟇・ｺｦ繝励Λ繝医・ $\rho^* \approx 0.0285$ 縺ｫ蜿取據縺励・p_{\text{opt}} \approx 1.35\times 10^{-2}$ 縺ｧ LMC 隍・尅諤ｧ $C_{\text{JS}}$ 縺檎｢ｺ邇・・魑ｴ讌ｵ螟ｧ・・0.27280`・峨ｒ縺ｨ繧九・
+確率的ライフゲームの統計力学・相転移 [Schulman & Seiden, 1978]、自己組織化臨界性 (SOC) [Bak, Chen, & Creutz, 1989]、および摂動定常アッシュ分布・生命性指標 [Vidūnas & Vaicekauskas, 2025; McCrum & Kee, 2024] の枠組みを反応ネットワークとエントロピー–複雑性平面 [López-Ruiz, Mancini, & Calbet, 1995; Lamberti et al., 2004; Astore et al., 2026] へ統合した：
+
+- **単分子暴走と2体グライダー衝突による逆転**：20,000 スープ（自然生成頻度は [Catagolue] と整合）から抽出した上位38種の単分子1ビット摂動網では、`beehive` が超臨界自己増幅（$M_{XX}=2.947, R_0^{\text{obj}}=7.474$、Perron–Frobenius 固有値 $\lambda_{\text{PF}}(0)=+90.81$）を示す。しかし上位25種の2体グライダー非弾性衝突断面積 $W_{\text{inel}}$ を組み込むと、`beehive` は衝突時 100% 破壊（自己生残 0%）される一方、`block` は 16.7% 生残するため、結合系（$\gamma=10$）では `block` (38.2%)・`blinker` (25.7%) 優位・`beehive` (20.8%) へ逆転し、$256\times 256$ トーラス実測値と整合する。
+- **空間反応フットプリントの 49 倍格差**：1ビット摂動が掃引する平均反応面積 $A_{\text{react}}(X)$ は `block` が **24.62 セル**、`blinker` が **32.92 セル** であるのに対し、`beehive` は **1,202.37 セル** に達する。
+- **多格子有限サイズスケーリング（$L=64, 128, 256, 512$）**：密度感受率 $\chi_\rho$ のピークは $L=64$ (`2.811`) $\to$ $L=512$ (`2.183` at $p_c \approx 7.42\times 10^{-3}$) と発散せず有限値に飽和し、2次元イジング型の相転移ではなく**滑らかなクロスオーバー転移**であることを実証した。$L=512$ の極低ノイズ極限（$p \le 1.5\times 10^{-6}$）では自然アッシュ密度プラトー $\rho^* \approx 0.0285$ に収束し、$p_{\text{opt}} \approx 1.35\times 10^{-2}$ で LMC 複雑性 $C_{\text{JS}}$ が確率共鳴極大（`0.27280`）をとる。
+
 ![Pillar 2 Reaction Network and Cross-Sections](../figures/fig2_reaction_network_and_cross_sections.png)
 ![Pillar 3 Perturbed Phase Diagram and HxC Trajectory](../figures/fig3_perturbed_phase_diagram_HC.png)
 ![Pillar 8 FSS and Nonlinear Kinetics](../figures/fig8_fss_and_nonlinear_kinetics.png)
 
 ---
 
-## 4. Pillar 4繝ｻ7・壼・ 65,536 繝ｫ繝ｼ繝ｫ螳・ｮ吶・螳悟・蝨ｰ蝗ｳ縺ｨ逡ｰ譏滉ｺｺ螳・ｮ呵飴繝ｻ隲也炊繧ｲ繝ｼ繝育匱隕・
-- **螳・ｮ吶・4逶ｸ蝨ｰ蝗ｳ**・壼・ 65,536 繝ｫ繝ｼ繝ｫ・・0,1 \notin B$・峨ｒ豸域ｻ・ｼ・,663・峨・繧｢繝・す繝･蜃晉ｸｮ・・8,184・峨・荵ｱ豬・ｼ・,433・峨・辷・匱・・3,256・峨↓螳悟・蛻・｡槭る撼辷・匱逧・ｼ晄眺・・prop > 0`, `huge < 0.25`・峨ｒ謖√▽繝ｫ繝ｼ繝ｫ縺ｯ蜈ｨ螳・ｮ吶〒繧上★縺・**55 蛟・*・医さ繝ｳ繧ｦ繧ｧ繧､譌・`B3*/S23*` 16蛟具ｼ狗焚譏滉ｺｺ譌・39蛟具ｼ峨・谺｡蜈・ヱ繝ｬ繝ｼ繝医・繝輔Ο繝ｳ繝・ぅ繧｢縺ｯ **21 蛟具ｼ井ｸ贋ｽ・0.032%・・* 縺ｧ縺ゅｊ縲～B3/S23` 縺ｯ蜴ｳ蟇・↓縺昴・荳翫↓菴咲ｽｮ縺吶ｋ・井ｸ榊､・遞ｮ繧ｳ繧｢菫晏ｭ・256 繝ｫ繝ｼ繝ｫ荳ｭ縺ｧ縺ｯ隨ｬ6菴搾ｼ峨・- **譁ｰ螂・焚譏滉ｺｺ螳・ｮ呵飴縺ｨ陦晉ｪ√ご繝ｼ繝・*・・  - **`B378/S134`**・育焚譏滉ｺｺ1菴搾ｼ会ｼ・繧ｻ繝ｫ逶ｴ莠､ $c/4$ 螳・ｮ呵飴・・obo$obo$obo$bo$bo!`・峨・21謖ｯ蜍募ｭ舌・0ﾂｰ蜿榊ｰ・勣・九う繝ｼ繧ｿ繝ｼ2遞ｮ・句ｯｾ豸域ｻ・ご繝ｼ繝医ｒ逋ｺ隕九・  - **`B3578/S12678`**繝ｻ**`B358/S1267`**・壼推縲・6繧ｻ繝ｫ逶ｴ莠､ $c/3$ 螳・ｮ呵飴縲￣12謖ｯ蜍募ｭ舌√う繝ｼ繧ｿ繝ｼ鄒､繧堤匱隕九・  - **`B38/S2378`**・亥・螳・ｮ吶ヱ繝ｬ繝ｼ繝・菴搾ｼ会ｼ啻Glider + Block -> 2 Gliders`・域ｮ矩ｪｸ繧ｼ繝ｭ・峨・繧ｰ繝ｩ繧､繝繝ｼ荵礼ｮ励ご繝ｼ繝医ｒ逋ｺ隕九・
+## 4. Pillar 4・7：全 65,536 ルール宇宙の完全地図と異星人宇宙船・論理ゲート発見
+
+古典的 Life-like ルール空間 [Gardner, 1970] の全容と複雑性・生命性指標 [McCrum & Kee, 2024] を 65,536 ルール規模で網羅定量化した。
+
+- **宇宙の4相地図**：全 65,536 ルール（$0,1 \notin B$）を消滅（2,663）・アッシュ凝縮（18,184）・乱流（1,433）・爆発（43,256）に完全分類。非爆発的伝播（`prop > 0`, `huge < 0.25`）を持つルールは全宇宙でわずか **55 個**（コンウェイ族 `B3*/S23*` 16個＋異星人族 39個）、4次元パレート・フロンティアは **21 個（上位 0.032%）** であり、`B3/S23` は厳密にその上に位置する（不変6種コア保存 256 ルール中では第6位）。
+- **新奇異星人宇宙船と衝突ゲート**：
+  - **`B378/S134`**（異星人1位）：8セル直交 $c/4$ 宇宙船（`obo$obo$obo$bo$bo!`）、221振動子、90°反射器＋イーター2種＋対消滅ゲートを発見。
+  - **`B3578/S12678`**・**`B358/S1267`**：各々 6セル直交 $c/3$ 宇宙船、P12振動子、イーター群を発見。
+  - **`B38/S2378`**（全宇宙パレート1位）：`Glider + Block -> 2 Gliders`（残骸ゼロ）のグライダー乗算ゲートを発見。
+
 ![Pillar 4 65536-Rule Universe Cartography](../figures/fig4_65536_rule_universe_cartography.png)
 ![Pillar 7 Alien Spaceships and Collision Gates](../figures/fig7_alien_pareto_universes.png)
 
 ---
 
-## 5. Pillar 9窶・1・・/N 荳企剞遯∫ｴ繝ｻ蟇ｾ遘ｰ繧ｷ繝ｼ繝臥焚譏滉ｺｺ隲也炊繧ｲ繝ｼ繝医・8繝ｫ繝ｼ繝ｫ譎ｮ驕肴ｧ繧ｯ繝ｩ繧ｹ
+## 5. Pillar 9–11：2/N 上限突破・対称シード異星人論理ゲート・8ルール普遍性クラス
 
-### 5.1 Pillar 9・壼ｮ夂炊 5・育┌髯宣｣邨・100% 蜑企勁菫ｮ蠕ｩ繧ｿ繧､繝ｪ繝ｳ繧ｰ・峨→ $N=15$ 荳企剞遯∫ｴ
-- **螳夂炊 5・育┌髯宣｣邨・100% 蜑企勁菫ｮ蠕ｩ繧ｿ繧､繝ｪ繝ｳ繧ｰ縺ｮ蟄伜惠・・*・・4\times 6$ 蜻ｨ譛溘・繝峨Α繝主ｸよ收讓｡讒假ｼ・obobo$obobo$bobobo$bobobo!`・峨・縲∽ｺ偵＞縺ｫ蟄､遶九＠縺・$2\times 2$ 繝悶Ο繝・け繧剃ｸ蛻・性縺ｾ縺ｪ縺・腰荳繝｢繝ｼ繧｢騾｣邨舌↑辟｡髯仙ｹｳ髱｢繝代ち繝ｼ繝ｳ縺ｧ縺ゅｊ縺ｪ縺後ｉ縲・*縺吶∋縺ｦ縺ｮ逕溘そ繝ｫ・・2/12 = 100%・峨′ 1 繧ｹ繝・ャ繝励〒閾ｪ霄ｫ縺ｮ蜑企勁繧剃ｿｮ蠕ｩ**縺吶ｋ縲ゅ％繧後・螳夂炊 4 縺ｫ縺翫￠繧九梧怏髯先ｧ縲堺ｻｮ螳壹′譛ｬ雉ｪ逧・〒縺ゅｋ縺薙→繧堤､ｺ縺吝宍蟇・ｧ区・蜿堺ｾ九〒縺ゅｋ縲ゅ＆繧峨↓ $5\times 5$ 繝医・繝ｩ繧ｹ縺ｧ縺ｯ謖ｿ蜈･菫ｮ蠕ｩ蟇・ｺｦ **150%・・15/10`・・* 繧帝＃謌舌☆繧九・- **$N=15$ 縺ｫ縺翫￠繧・$2/N$ 荳企剞遯∫ｴ**・・N=4 \dots 14$ 縺ｧ隕ｳ貂ｬ縺輔ｌ縺・$2/N$ 荳企剞繧堤ｴ繧翫・*$N=15$・・2ob2o$2obo$3bo$3bob2o$2b2ob2o!`・峨〒 `rep1_del = 4`・・6.67%・・* 繧帝＃謌舌☆繧句宍蟇・撕豁｢迚ｩ菴薙ｒ逋ｺ隕九＠縺滂ｼ・long_ship` 縺ｮ $2/8 = 25.0\%$ 繧呈峩譁ｰ・峨・
+### 5.1 Pillar 9：定理 5（無限連結 100% 削除修復タイリング）と $N=15$ 上限突破
+Elkies による無限平面上の静止物体最大密度問題 [Elkies, 1998] および有限静止物体列挙 [OEIS A019473] に対し、自己修復密度の上界を有限系と無限周期系で分離した：
+- **定理 5（無限連結 100% 削除修復タイリングの存在）**：$4\times 6$ 周期のドミノ市松模様（`obobo$obobo$bobobo$bobobo!`）は、互いに孤立した $2\times 2$ ブロックを一切含まない単一モーア連結な無限平面パターンでありながら、**すべての生セル（12/12 = 100%）が 1 ステップで自身の削除を修復**する。これは定理 4 における「有限性」仮定が本質的であることを示す厳密構成反例である。さらに $5\times 5$ トーラスでは挿入修復密度 **150%（`15/10`）** を達成する。
+- **$N=15$ における $2/N$ 上限突破**：$N=4 \dots 14$ で観測された $2/N$ 上限を破り、**$N=15$（`2ob2o$2obo$3bo$3bob2o$2b2ob2o!`）で `rep1_del = 4`（26.67%）** を達成する厳密静止物体を発見した（`long_ship` の $2/8 = 25.0\%$ を更新）。
+
 ![Pillar 9 Repair Density Bounds](../figures/fig9_repair_density_bounds.png)
 
-### 5.2 Pillar 10・壼ｯｾ遘ｰ繧ｷ繝ｼ繝峨↓繧医ｋ逡ｰ譏滉ｺｺ螳・ｮ呵飴繝ｻ隲也炊繧ｲ繝ｼ繝医・諡｡蜈・蜷・Ν繝ｼ繝ｫ 36,000 蛟九・蟇ｾ遘ｰ繧ｷ繝ｼ繝画爾邏｢縺ｫ繧医ｊ縲・*`B378/S134`** 縺ｧ **7 繧ｻ繝ｫ $c/4$ 螳・ｮ呵飴**・・bo$bo$$3o$$obo!`・峨・**14 繧ｻ繝ｫ $c/5$ 螳・ｮ呵飴**・・b3o$2obo$o$o$2obo$b3o!`・峨・**2 闊ｹ 90ﾂｰ 蛛丞髄繧ｲ繝ｼ繝・*縲・*`B3578/S12678`** 縺ｨ **`B358/S1267`** 縺ｧ蜷・・**9 繧ｻ繝ｫ $c/3$ 螳・ｮ呵飴**縲・*`B38/S2378`** 縺ｧ **15 蛟九・螟壽叛蜃ｺ繧ｷ繝ｼ繝・*繝ｻ**繧ｼ繝ｭ谿矩ｪｸ繧ｰ繝ｩ繧､繝繝ｼ荵礼ｮ励ご繝ｼ繝・*繧堤匱隕九＠縺溘・
+### 5.2 Pillar 10：対称シードによる異星人宇宙船・論理ゲートの拡充
+各ルール 36,000 個の対称シード探索により、**`B378/S134`** で **7 セル $c/4$ 宇宙船**（`bo$bo$$3o$$obo!`）・**14 セル $c/5$ 宇宙船**（`b3o$2obo$o$o$2obo$b3o!`）・**2 船 90° 偏向ゲート**、**`B3578/S12678`** と **`B358/S1267`** で各々 **9 セル $c/3$ 宇宙船**、**`B38/S2378`** で **15 個の多放出シード**・**ゼロ残骸グライダー乗算ゲート**を発見した。
+
 ![Pillar 10 Alien Engineering Gates](../figures/fig10_alien_engineering_gates.png)
 
-### 5.3 Pillar 11・・ 繝ｫ繝ｼ繝ｫ $H \times C$ 譎ｮ驕肴ｧ繧ｯ繝ｩ繧ｹ縺ｮ遒ｺ遶・莉｣陦ｨ 8 繝ｫ繝ｼ繝ｫ・郁ｨ・640 繝ｩ繝ｳ・峨・ $256\times 256$ 繝医・繝ｩ繧ｹ謗・ｼ輔↓繧医ｊ縲・*繧ｳ繝ｳ繧ｦ繧ｧ繧､譌・5 繝ｫ繝ｼ繝ｫ縺吶∋縺ｦ縺・$H \times C$ 蟷ｳ髱｢荳翫〒蜷御ｸ縺ｮ譎ｮ驕阪い繝ｼ繝・ｼ・C_{\text{JS}} \approx 0.263 \sim 0.269$・峨↓蜿取據縺吶ｋ**荳譁ｹ縲∫焚譏滉ｺｺ `B3578/S12678` 縺ｯ $p_c = 4.83\times 10^{-3}$ 縺ｧ $\chi_\rho = 12.270$ 縺ｮ驪ｭ縺・ｻ｢遘ｻ繧堤､ｺ縺吶％縺ｨ繧貞ｮ溯ｨｼ縺励◆縲・
+### 5.3 Pillar 11：8 ルール $H \times C$ 普遍性クラスの確立
+Jensen–Shannon 統計的複雑性 $C_{\text{JS}}$ [Lamberti et al., 2004] に基づく時空間 $H \times C$ 平面解析 [Astore et al., 2026] を摂動ルール群へ拡張し、代表 8 ルール（計 640 ラン）の $256\times 256$ トーラス掃引により、**コンウェイ族 5 ルールすべてが $H \times C$ 平面上で同一の普遍アーチ（$C_{\text{JS}} \approx 0.263 \sim 0.269$）に収束する**一方、異星人 `B3578/S12678` は $p_c = 4.83\times 10^{-3}$ で $\chi_\rho = 12.270$ の鋭い転移を示すことを実証した。
+
 ![Pillar 11 Perturbed Universality Class](../figures/fig11_perturbed_universality_HC.png)
 
 ---
 
-## 6. 縲碁ｻ・≡繝ｫ繝ｼ繝医榊・髢九い繧ｻ繝・ヨ・医☆縺ｹ縺ｦ讀懆ｨｼ繝ｻ繝励ャ繧ｷ繝･貂医∩・・- **Zenn 蜈ｬ髢玖ｨ倅ｺ・*: `https://zenn.dev/uk1s/articles/ae141d34cfe50b`
-- **GitHub 繝ｪ繝昴ず繝医Μ**: `https://github.com/uk1su/life-game-research`
-- **繝悶Λ繧ｦ繧ｶ繝・Δ (GitHub Pages)**: [docs/index.html](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/docs/index.html)
-- **迢ｬ遶区､懆ｨｼ繝ｭ繧ｰ (57/57 RLE PASS)**: [VERIFICATION_LOG.md](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/VERIFICATION_LOG.md)
-- **謚慕ｨｿ繝ｻ蜈ｬ髢狗畑繝代ャ繧ｱ繝ｼ繧ｸ**: [conwaylife_forum_post.md](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/publications/conwaylife_forum_post.md), [reddit_showcase.md](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/publications/reddit_showcase.md), [zenn_article_ja.md](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/publications/zenn_article_ja.md), [ipsj_abstract_ja.md](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/publications/ipsj_abstract_ja.md), [.zenodo.json](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/.zenodo.json)
+## 6. 「黄金ルート」公開アセット（すべて検証・プッシュ済み）
+- **Zenn 公開記事**: `https://zenn.dev/uk1s/articles/ae141d34cfe50b`
+- **GitHub リポジトリ**: `https://github.com/uk1su/life-game-research`
+- **ブラウザデモ (GitHub Pages)**: [`docs/index.html`](../docs/index.html)
+- **独立検証ログ (57/57 RLE PASS)**: [`VERIFICATION_LOG.md`](../VERIFICATION_LOG.md)
+- **投稿・公開用パッケージ**: [`conwaylife_forum_post.md`](../publications/conwaylife_forum_post.md), [`reddit_showcase.md`](../publications/reddit_showcase.md), [`zenn_article_ja.md`](../publications/zenn_article_ja.md), [`zenn_part2_ja.md`](../publications/zenn_part2_ja.md), [`ipsj_abstract_ja.md`](../publications/ipsj_abstract_ja.md), [`.zenodo.json`](../.zenodo.json), [`references.bib`](references.bib)
 
+---
+
+## 7. 参考文献 (References)
+
+1. **[Gardner, 1970]** M. Gardner, "Mathematical Games: The Fantastic Combinations of John Conway's New Solitaire Game 'Life'", *Scientific American*, Vol. 223, No. 4, pp. 120–123, Oct. 1970.
+2. **[Schulman & Seiden, 1978]** L. S. Schulman and P. E. Seiden, "Statistical mechanics of a dynamical system based on Conway's game of Life", *Journal of Statistical Physics*, Vol. 19, pp. 293–314, 1978.
+3. **[Bak, Chen, & Creutz, 1989]** P. Bak, K. Chen, and M. Creutz, "Self-organized criticality in the 'Game of Life'", *Nature*, Vol. 342, pp. 780–782, 1989.
+4. **[López-Ruiz, Mancini, & Calbet, 1995]** R. López-Ruiz, H. L. Mancini, and X. Calbet, "A statistical measure of complexity", *Physics Letters A*, Vol. 209, No. 5–6, pp. 321–326, 1995. DOI: `10.1016/0375-9601(95)00867-5`.
+5. **[Elkies, 1998]** N. D. Elkies, "The Still-Life Density Problem and Its Generalizations", in *Voronoi's Impact on Modern Science, Book I*, 1998. `arXiv:math/9905194`.
+6. **[Winfree, 2001]** A. T. Winfree, *The Geometry of Biological Time*, 2nd ed., Springer, New York, 2001. DOI: `10.1007/978-1-4757-3484-3`.
+7. **[Lamberti et al., 2004]** P. W. Lamberti, M. T. Martin, A. Plastino, and O. A. Rosso, "Intensive entropic non-triviality measure", *Physica A*, Vol. 334, No. 1–2, pp. 119–131, 2004. DOI: `10.1016/j.physa.2003.11.005`.
+8. **[Brown et al., 2023]** N. Brown, C. Cheng, T. Jacobi, M. Karpovich, M. Merzenich, D. Raucci, and M. Riley, "Conway's Game of Life is Omniperiodic", `arXiv:2312.02799`, 2023.
+9. **[McCrum & Kee, 2024]** J. McCrum and T. P. Kee, "Conway's Game of Life as an Analogue to a Habitable World: Livingness beyond the Biological", *Proceedings of IAU Symposium 387*, Cambridge University Press, `arXiv:2410.22389`, 2024.
+10. **[Vidūnas & Vaicekauskas, 2025]** R. Vidūnas and A. Vaicekauskas, "Conway's game Life perturbed", `arXiv:2503.19869`, 2025.
+11. **[Astore et al., 2026]** L. M. Astore, A. C. Frery, P. C. de Lima e Silva, and F. G. Guimarães, "Spatiotemporal Dynamics of Conway's Game of Life in the Entropy–Complexity Plane", `arXiv:2610.31708`, 2026.
+12. **[OEIS A019473]** R. Munafo et al., "Number of stable n-celled patterns ('still lifes') in Conway's Game of Life", The On-Line Encyclopedia of Integer Sequences, https://oeis.org/A019473.
+13. **[Catagolue]** A. P. Goucher, "Catagolue: An online database of objects in Conway's Game of Life and similar cellular automata", https://catagolue.hatsya.com/.

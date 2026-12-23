@@ -1,4 +1,4 @@
-# 摂動ライフゲームの厳密理論・反応速度論・8本柱統合研究モノグラフ
+# 摂動ライフゲームの厳密理論・反応速度論・11本柱統合研究モノグラフ
 **Perturbed Conway's Game of Life: Exact Self-Repair Theorems, Winfree Phase Resetting, Coupled Kinetic Stabilization, Finite-Size Scaling, and Exhaustive 65,536-Rule Cartography**
 
 [![Verification](https://img.shields.io/badge/RLE_Verification-57%2F57_PASS-brightgreen)](VERIFICATION_LOG.md)
@@ -47,7 +47,7 @@
 ## 「黄金ルート」公開キット (`publications/` & GitHub Pages & Zenodo)
 - **ConwayLife.com フォーラム投稿案**: [`publications/conwaylife_forum_post.md`](publications/conwaylife_forum_post.md)（LifeViewer `[code]` RLE 付き）
 - **Reddit (`r/gameoflife` / `r/cellular_automata`)**: [`publications/reddit_showcase.md`](publications/reddit_showcase.md)
-- **Zenn 技術解説記事**: [`publications/zenn_article_ja.md`](publications/zenn_article_ja.md)
+- **Zenn 技術解説記事**: [`publications/zenn_article_ja.md`](publications/zenn_article_ja.md)（続編: [`publications/zenn_part2_ja.md`](publications/zenn_part2_ja.md)）
 - **情報処理学会 (IPSJ) 研究会予稿構成**: [`publications/ipsj_abstract_ja.md`](publications/ipsj_abstract_ja.md)
 - **Zenodo DOI / 引用メタデータ**: [`.zenodo.json`](.zenodo.json), [`CITATION.cff`](CITATION.cff)（GitHub Releases を Zenodo と連携すれば即座に DOI が発行されます）
 - **GitHub Pages 有効化手順**: リポジトリの `Settings -> Pages -> Source: Deploy from a branch -> Branch: main /docs` を選択するだけで `https://uk1su.github.io/life-game-research/` が公開されます。
@@ -55,11 +55,30 @@
 ---
 
 ## ディレクトリ構成
-- [`paper/monograph_ja.md`](paper/monograph_ja.md) — 8本柱完全版・日本語研究モノグラフ
-- [`VERIFICATION_LOG.md`](VERIFICATION_LOG.md) — 全定理・OEIS・38本RLE・SHA-256 検証ログ
-- `patterns/` — Golly / LifeViewer 互換 `.rle` パターン集（38本）
-- `src/` — Rust 64bit 並列計算エンジン（`pillar1` 〜 `pillar8`）
+- [`paper/monograph_ja.md`](paper/monograph_ja.md) — 11本柱完全版・日本語研究モノグラフ
+- [`paper/references.bib`](paper/references.bib) — 検証済み BibTeX 参考文献データベース（全13件）
+- [`VERIFICATION_LOG.md`](VERIFICATION_LOG.md) — 全定理・OEIS・57本RLE・SHA-256 検証ログ
+- `patterns/` — Golly / LifeViewer 互換 `.rle` パターン集（57本）
+- `src/` — Rust 64bit 並列計算エンジン（`pillar1` 〜 `pillar11`）
 - `scripts/` — Python 検証・解析・作図・GIF生成スクリプト & `reproduce_all.ps1`
 - `data/` — 全実験の厳密 JSON データ
-- `figures/` — 300 DPI 図版 8枚 (`fig1`〜`fig8`) + アニメーション GIF 4枚
+- `figures/` — 300 DPI 図版 11枚 (`fig1`〜`fig11`) + アニメーション GIF 6枚
 - `docs/` — GitHub Pages 用インタラクティブ HTML5 ブラウザシミュレータ (`index.html`)
+
+---
+
+## 主な参考文献 (Key References)
+
+本研究の理論定式化・ベンチマーク・比較解析は、以下の検証済み先行研究および標準データベースに基づいています（完全な BibTeX は [`paper/references.bib`](paper/references.bib) を参照）。
+
+1. **M. Gardner** (1970), *"Mathematical Games: The Fantastic Combinations of John Conway's New Solitaire Game 'Life'"*, *Scientific American* 223(4), 120–123.
+2. **L. S. Schulman & P. E. Seiden** (1978), *"Statistical mechanics of a dynamical system based on Conway's game of Life"*, *J. Stat. Phys.* 19, 293–314.
+3. **P. Bak, K. Chen, & M. Creutz** (1989), *"Self-organized criticality in the 'Game of Life'"*, *Nature* 342, 780–782.
+4. **N. D. Elkies** (1998), *"The Still-Life Density Problem and Its Generalizations"*, *Voronoi's Impact on Modern Science, Book I*, `arXiv:math/9905194`.
+5. **A. T. Winfree** (2001), *The Geometry of Biological Time* (2nd ed.), Springer. DOI: `10.1007/978-1-4757-3484-3`.
+6. **P. W. Lamberti, M. T. Martin, A. Plastino, & O. A. Rosso** (2004), *"Intensive entropic non-triviality measure"*, *Physica A* 334(1–2), 119–131. DOI: `10.1016/j.physa.2003.11.005`.
+7. **N. Brown et al.** (2023), *"Conway's Game of Life is Omniperiodic"*, `arXiv:2312.02799`.
+8. **J. McCrum & T. P. Kee** (2024), *"Conway's Game of Life as an Analogue to a Habitable World: Livingness beyond the Biological"*, *Proc. IAU Symp. 387*, `arXiv:2410.22389`.
+9. **R. Vidūnas & A. Vaicekauskas** (2025), *"Conway's game Life perturbed"*, `arXiv:2503.19869`.
+10. **L. M. Astore et al.** (2026), *"Spatiotemporal Dynamics of Conway's Game of Life in the Entropy–Complexity Plane"*, `arXiv:2610.31708`.
+11. **OEIS A019473** (R. Munafo et al.): [Number of stable n-celled patterns ("still lifes")](https://oeis.org/A019473) / **Catagolue** (A. P. Goucher): [catagolue.hatsya.com](https://catagolue.hatsya.com/).

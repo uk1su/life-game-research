@@ -1,7 +1,7 @@
 {
   "title": "Perturbed Conway's Game of Life: Exact Self-Repair Theorems, Coupled Kinetic Stabilization, and Exhaustive 65,536-Rule Cartography",
   "upload_type": "dataset",
-  "description": "An 8-pillar mathematical and computational monograph on Perturbed Conway's Game of Life (B3/S23) and all 65,536 vacuum-preserving outer-totalistic cellular automata (0,1 not in B). Includes formal local proofs of Theorems 1-4, exhaustive 1-bit and 2-bit self-repair censuses across OEIS A019473 (N=4..14, 1,082 species), Winfree phase-resetting curves for oscillators and spaceships, automated alien spaceship and collision-gate discovery across non-Conway propagating rules, multi-lattice finite-size scaling (L=64..512), verified Golly RLEs, and an interactive HTML5 browser explorer.",
+  "description": "An 11-pillar mathematical and computational monograph on Perturbed Conway's Game of Life (B3/S23) and all 65,536 vacuum-preserving outer-totalistic cellular automata (0,1 not in B). Includes formal local proofs of Theorems 1-5, exhaustive 1-bit and 2-bit self-repair censuses across OEIS A019473 (N=4..14, 1,082 species) plus N=15 ceiling-breaking patterns, Winfree phase-resetting curves for oscillators and spaceships, automated alien spaceship and collision-gate discovery across non-Conway propagating rules, multi-lattice finite-size scaling (L=64..512), 8-rule HxC universality class analysis, 57 verified Golly RLEs, and an interactive HTML5 browser explorer.",
   "creators": [
     {
       "name": "uk1su",
@@ -25,5 +25,20 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
+  ],
+  "references": [
+    "Gardner, M. (1970). Mathematical Games: The Fantastic Combinations of John Conway's New Solitaire Game 'Life'. Scientific American, 223(4), 120-123.",
+    "Schulman, L. S., & Seiden, P. E. (1978). Statistical mechanics of a dynamical system based on Conway's game of Life. Journal of Statistical Physics, 19, 293-314.",
+    "Bak, P., Chen, K., & Creutz, M. (1989). Self-organized criticality in the 'Game of Life'. Nature, 342, 780-782.",
+    "Lopez-Ruiz, R., Mancini, H. L., & Calbet, X. (1995). A statistical measure of complexity. Physics Letters A, 209(5-6), 321-326. https://doi.org/10.1016/0375-9601(95)00867-5",
+    "Elkies, N. D. (1998). The Still-Life Density Problem and Its Generalizations. Voronoi's Impact on Modern Science, Book I. arXiv:math/9905194.",
+    "Winfree, A. T. (2001). The Geometry of Biological Time (2nd ed.). Springer. https://doi.org/10.1007/978-1-4757-3484-3",
+    "Lamberti, P. W., Martin, M. T., Plastino, A., & Rosso, O. A. (2004). Intensive entropic non-triviality measure. Physica A, 334(1-2), 119-131. https://doi.org/10.1016/j.physa.2003.11.005",
+    "Brown, N., Cheng, C., Jacobi, T., Karpovich, M., Merzenich, M., Raucci, D., & Riley, M. (2023). Conway's Game of Life is Omniperiodic. arXiv:2312.02799.",
+    "McCrum, J., & Kee, T. P. (2024). Conway's Game of Life as an Analogue to a Habitable World: Livingness beyond the Biological. Proc. IAU Symposium 387. arXiv:2410.22389.",
+    "Vidunas, R., & Vaicekauskas, A. (2025). Conway's game Life perturbed. arXiv:2503.19869.",
+    "Astore, L. M., Frery, A. C., de Lima e Silva, P. C., & Guimaraes, F. G. (2026). Spatiotemporal Dynamics of Conway's Game of Life in the Entropy-Complexity Plane. arXiv:2610.31708.",
+    "Munafo, R., et al. Number of stable n-celled patterns ('still lifes') in Conway's Game of Life. OEIS A019473. https://oeis.org/A019473",
+    "Goucher, A. P. Catagolue: An online database of objects in Conway's Game of Life and similar cellular automata. https://catagolue.hatsya.com/"
   ]
 }

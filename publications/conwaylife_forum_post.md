@@ -4,7 +4,7 @@ Hi everyone,
 
 Following Vidūnas & Vaicekauskas (2025, *Conway's game Life perturbed*, arXiv:2503.19869), we noticed that in the rare-noise limit $p \to 0^+$ on $\mathbb{Z}^2$, every non-trivial 1-bit flip lies inside the finite 2-cell halo $S(A) = A \cup \{c \notin A : d_\infty(c, A) \le 2\}$. We wrote a multi-threaded Rust + Python verification suite covering **all 1,082 strict still lifes up to $N = 14$ (OEIS A019473)**, **223 species up to $N=12$ under simultaneous 2-bit flips**, **17 verified oscillators/spaceships**, and **all 65,536 outer-totalistic rules ($0,1 \notin B$)**.
 
-Full repository, verification log (`38/38 RLEs PASS`), and interactive browser demo:
+Full repository, verification log (`57/57 RLEs PASS`), and interactive browser demo:
 - **GitHub**: https://github.com/uk1su/life-game-research
 - **Interactive Browser Demo**: https://uk1su.github.io/life-game-research/
 
@@ -55,3 +55,15 @@ o2bo$b2o$2o!
 [code]x = 21, y = 24, rule = B38/S2378
 20bo$18b2o$19b2o19$2o$2o!
 [/code]
+
+---
+
+### References
+- **M. Gardner** (1970), *"Mathematical Games: The Fantastic Combinations of John Conway's New Solitaire Game 'Life'"*, *Scientific American* 223(4), 120–123.
+- **N. D. Elkies** (1998), *"The Still-Life Density Problem and Its Generalizations"*, *Voronoi's Impact on Modern Science, Book I*, `arXiv:math/9905194`.
+- **A. T. Winfree** (2001), *The Geometry of Biological Time* (2nd ed.), Springer. DOI: `10.1007/978-1-4757-3484-3`.
+- **N. Brown et al.** (2023), *"Conway's Game of Life is Omniperiodic"*, `arXiv:2312.02799`.
+- **R. Vidūnas & A. Vaicekauskas** (2025), *"Conway's game Life perturbed"*, `arXiv:2503.19869`.
+- **L. M. Astore et al.** (2026), *"Spatiotemporal Dynamics of Conway's Game of Life in the Entropy–Complexity Plane"*, `arXiv:2610.31708`.
+- **OEIS A019473** (R. Munafo et al.), https://oeis.org/A019473
+- **Catagolue** (A. P. Goucher), https://catagolue.hatsya.com/
