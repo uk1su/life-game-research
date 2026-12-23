@@ -9,7 +9,7 @@ import os
 import re
 from collections import defaultdict
 
-REPO = r"C:\Users\koto\.gemini\antigravity\scratch\life-game-research"
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(REPO, "data")
 PAT_DIR = os.path.join(REPO, "patterns")
 NEIGH = [(-1,-1),(-1,0),(-1,1),(0,-1),(0,1),(1,-1),(1,0),(1,1)]

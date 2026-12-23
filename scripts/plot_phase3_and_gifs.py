@@ -12,7 +12,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from PIL import Image, ImageDraw
 
-REPO = r"C:\Users\koto\.gemini\antigravity\scratch\life-game-research"
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(REPO, "data")
 FIGS = os.path.join(REPO, "figures")
 ANIM = os.path.join(FIGS, "animations")
