@@ -13,7 +13,10 @@ $pillars = @(
     "pillar5_theorems_and_n15",
     "pillar6_oscillators_spaceships",
     "pillar7_pareto_universes",
-    "pillar8_fss_and_kinetics"
+    "pillar8_fss_and_kinetics",
+    "pillar9_repair_density_bounds",
+    "pillar10_alien_engineering",
+    "pillar11_perturbed_universality"
 )
 
 foreach ($name in $pillars) {
@@ -33,4 +36,5 @@ python "$Root\scripts\extract_special_still_lifes.py"
 python "$Root\scripts\export_and_verify_rles.py"
 python "$Root\scripts\analyze_and_plot.py"
 python "$Root\scripts\plot_phase2_and_gifs.py"
-Write-Host "All 8 pillars and verification logs reproduced."
+python "$Root\scripts\plot_phase3_and_gifs.py"
+Write-Host "All 11 pillars and verification logs reproduced."

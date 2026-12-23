@@ -41,7 +41,7 @@
 <aside>
   <div>
     <h1>Perturbed GoL Lab</h1>
-    <div class="sub">Pillars 1–8 Interactive Verifier &amp; RLE Showcase</div>
+    <div class="sub">Pillars 1–11 Explorer | <a href="https://zenn.dev/uk1s/articles/ae141d34cfe50b" target="_blank" style="color:var(--accent);">Zenn Article</a></div>
   </div>
   <div style="display:flex;gap:6px;align-items:center;">
     <label>Rule <input id="rule-input" type="text" value="B3/S23" style="width:105px;"></label>
@@ -55,8 +55,13 @@
     <div class="preset-group">Pillar 6: Winfree PRCs &amp; Spaceships</div>
     <button class="preset-btn" onclick="loadPreset('quadpole_prc')">Quadpole (P2) Winfree Phase Reset<small>1-bit flip induces exact Δφ = 1 shift</small></button>
     <button class="preset-btn" onclick="loadPreset('hwss_heal')">HWSS (N=13) In-Flight Self-Repair<small>8.84% 1-bit recovery while moving c/2</small></button>
-    <div class="preset-group">Pillar 7: Alien &amp; Pareto Universes</div>
-    <button class="preset-btn" onclick="loadPreset('b378_ship')">B378/S134: Alien c/4 Ortho Ship<small>8-cell spaceship in #1 alien propagator</small></button>
+    <div class="preset-group">Pillar 9: Ceiling Breakers (B3/S23)</div>
+    <button class="preset-btn" onclick="loadPreset('n15_4del')">N=15 Record 4-Deletion Healer<small>Breaks 2/N ceiling (26.7% 1-del repair)</small></button>
+    <div class="preset-group">Pillar 7 &amp; 10: Alien &amp; Pareto Universes</div>
+    <button class="preset-btn" onclick="loadPreset('b378_ship')">B378/S134: Alien c/4 Ortho Ship (pop=8)<small>8-cell spaceship in #1 alien propagator</small></button>
+    <button class="preset-btn" onclick="loadPreset('b378_c4_7')">B378/S134: Minimal 7-Cell c/4 Ship<small>Symmetric-seed discovery (bo$bo$$3o$$obo!)</small></button>
+    <button class="preset-btn" onclick="loadPreset('b378_c5_14')">B378/S134: Symmetric c/5 Ship (pop=14)<small>P5 orthogonal ship (b3o$2obo$o$o$2obo$b3o!)</small></button>
+    <button class="preset-btn" onclick="loadPreset('b378_deflect')">B378/S134: 2-Ship 90° Deflection Gate<small>Two orthogonal c/4 ships deflect into 1</small></button>
     <button class="preset-btn" onclick="loadPreset('b3578_ship')">B3578/S12678: Alien c/3 Ortho Ship<small>6-cell spaceship (2bo$bo$2o$obo!)</small></button>
     <button class="preset-btn" onclick="loadPreset('b358_ship')">B358/S1267: Alien c/3 Ortho Ship<small>6-cell spaceship (o2bo$b2o$2o!)</small></button>
     <button class="preset-btn" onclick="loadPreset('b38_mult')">B38/S2378: Glider Multiplier Gate<small>Glider + Block → 2 Gliders (0 ash)</small></button>
@@ -92,7 +97,11 @@ const PRESETS = {
   n5_boat: { rule: "B3/S23", rle: "x = 4, y = 4, rule = B3/S23\no$2bo$bobo$2bo!" },
   quadpole_prc: { rule: "B3/S23", rle: "x = 7, y = 8, rule = B3/S23\nbo$2o$obo$$2bobo$$4bobo$5b2o!" },
   hwss_heal: { rule: "B3/S23", rle: "x = 7, y = 5, rule = B3/S23\n3b2o$bo4bo$o$o5bo$6o!" },
+  n15_4del: { rule: "B3/S23", rle: "x = 7, y = 5, rule = B3/S23\n2ob2o$2obo$3bo$3bob2o$2b2ob2o!" },
   b378_ship: { rule: "B378/S134", rle: "x = 3, y = 5, rule = B378/S134\nobo$obo$obo$bo$bo!" },
+  b378_c4_7: { rule: "B378/S134", rle: "x = 3, y = 6, rule = B378/S134\nbo$bo$$3o$$obo!" },
+  b378_c5_14: { rule: "B378/S134", rle: "x = 4, y = 6, rule = B378/S134\nb3o$2obo$o$o$2obo$b3o!" },
+  b378_deflect: { rule: "B378/S134", rle: "x = 19, y = 27, rule = B378/S134\n14b5o$14b2o2bo$16b2o19$obo$obo$obo$bo$bo!" },
   b3578_ship: { rule: "B3578/S12678", rle: "x = 3, y = 4, rule = B3578/S12678\n2bo$bo$2o$obo!" },
   b358_ship: { rule: "B358/S1267", rle: "x = 4, y = 3, rule = B358/S1267\no2bo$b2o$2o!" },
   b38_mult: { rule: "B38/S2378", rle: "x = 21, y = 24, rule = B38/S2378\n20bo$18b2o$19b2o19$2o$2o!" }

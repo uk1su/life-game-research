@@ -1,0 +1,4 @@
+#N B3578/S12678 catalytic_eater Gate
+#C Pillar 10 logic gate: catalytic_eater vs ash2_p1_pop2
+x = 25, y = 5, rule = B3578/S12678
+bo$o22b2o$22b3o$22b2o$23b2o!

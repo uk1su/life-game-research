@@ -1,0 +1,4 @@
+#N B378/S134 catalytic_eater Gate
+#C Pillar 10 logic gate: catalytic_eater vs ash4_p2_pop3
+x = 6, y = 27, rule = B378/S134
+3b2o$5bo$$$$$$$$$$$$$$$$$$$$$bo$bo$obo$obo$obo!

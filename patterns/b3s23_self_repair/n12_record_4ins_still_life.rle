@@ -1,0 +1,4 @@
+#N N=12 Record 4-Insertion Self-Repairing Strict Still Life
+#C Pillar 9: rep1_ins=4/12=33.33%.
+x = 5, y = 6, rule = B3/S23
+2o$bo$bob2o$2obo$3bo$3b2o!

@@ -1,15 +1,16 @@
 # 摂動ライフゲームの厳密理論・反応速度論・8本柱統合研究モノグラフ
 **Perturbed Conway's Game of Life: Exact Self-Repair Theorems, Winfree Phase Resetting, Coupled Kinetic Stabilization, Finite-Size Scaling, and Exhaustive 65,536-Rule Cartography**
 
-[![Verification](https://img.shields.io/badge/RLE_Verification-38%2F38_PASS-brightgreen)](VERIFICATION_LOG.md)
+[![Verification](https://img.shields.io/badge/RLE_Verification-57%2F57_PASS-brightgreen)](VERIFICATION_LOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+> **Zenn 解説記事**: [Rust 16並列で「ノイズ入りライフゲーム」と全65,536ルール宇宙を網羅解析して見つけたこと](https://zenn.dev/uk1s/articles/ae141d34cfe50b)  
 > **インタラクティブ・ブラウザデモ (GitHub Pages)**: [https://uk1su.github.io/life-game-research/](https://uk1su.github.io/life-game-research/)（`docs/index.html`）  
-> **独立ゼロトラスト検証ログ**: [VERIFICATION_LOG.md](VERIFICATION_LOG.md)（全定理・OEIS 全1,082種・全38本の `.rle`・全JSONのSHA-256）
+> **独立ゼロトラスト検証ログ**: [VERIFICATION_LOG.md](VERIFICATION_LOG.md)（全定理・OEIS 全1,082種・全57本の `.rle`・全JSONのSHA-256）
 
 ---
 
-## 8つの研究の柱 (8 Pillars of Discovery)
+## 11個の柱 (11 Pillars of Discovery)
 
 | Pillar | 内容 | 主な新発見 | 図版 / データ |
 | --- | --- | --- | --- |
@@ -21,6 +22,9 @@
 | **Pillar 6** | **振動子・宇宙船の Winfree PRC** | `Quadpole` で $\Delta\phi=1$ 位相リセット。宇宙船修復率はサイズで単調増 (`Glider` 1.54%→`HWSS` 8.84%) | [`fig6`](figures/fig6_winfree_phase_resetting.png) |
 | **Pillar 7** | **異星人宇宙船・衝突ゲート自動発見** | `B378/S134` で新 $c/4$ 宇宙船＋反射器・イーター、計 **55** 伝播ルールを特定 | [`fig7`](figures/fig7_alien_pareto_universes.png) |
 | **Pillar 8** | **$L=64\dots 512$ FSS & 反応フットプリント** | $\chi_\rho$ 非発散（滑らかなクロスオーバー）、`beehive` 反応面積 $1,202$ セル | [`fig8`](figures/fig8_fss_and_nonlinear_kinetics.png) |
+| **Pillar 9** | **定理5（周期タイリング）& $2/N$ 上限突破** | $N=15$ で `rep1_del=4` (26.7%) 達成。$4\times 6$ 連結タイルで 100% 削除修復 | [`fig9`](figures/fig9_repair_density_bounds.png) |
+| **Pillar 10** | **対称シード異星人銃 & 論理ゲート** | `B378/S134` で新7セル $c/4$・14セル $c/5$ 宇宙船＆2船90°偏向ゲート発見 | [`fig10`](figures/fig10_alien_engineering_gates.png) |
+| **Pillar 11** | **代表8ルールの $H\times C$ 普遍性クラス** | コンウェイ族5ルールが共通の $C_{\text{JS}}\approx 0.265$ 普遍アーチに収束 | [`fig11`](figures/fig11_perturbed_universality_HC.png) |
 
 ---
 
@@ -33,6 +37,10 @@
 | Pillar 7: 異星人 `B378/S134` $c/4$ 宇宙船 | Pillar 3: 確率共鳴 (`p=1.35e-2`) |
 | :---: | :---: |
 | ![Anim 3](figures/animations/anim3_alien_pareto_spaceships.gif) | ![Anim 4](figures/animations/anim4_perturbed_stochastic_resonance.gif) |
+
+| Pillar 9: $N=15$ 4削除修復記録保持物体 | Pillar 10: `B378/S134` 2船90°偏向ゲート |
+| :---: | :---: |
+| ![Anim 5](figures/animations/anim5_repair_family.gif) | ![Anim 6](figures/animations/anim6_alien_logic_gates.gif) |
 
 ---
 

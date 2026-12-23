@@ -1,0 +1,4 @@
+#N B3578/S12678 Symmetric-Seed Spaceship #1
+#C Pillar 10: P=6, vel=[0, -2], pop=9
+x = 3, y = 4, rule = B3578/S12678
+b2o$3o$2o$b2o!

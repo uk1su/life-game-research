@@ -1,0 +1,4 @@
+#N B378/S134 Symmetric-Seed Spaceship #1
+#C Pillar 10: P=5, vel=[0, -1], pop=14
+x = 4, y = 6, rule = B378/S134
+b3o$2obo$o$o$2obo$b3o!

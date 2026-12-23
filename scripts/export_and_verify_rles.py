@@ -134,6 +134,8 @@ def save_rle(subdir, fname, cells, name, comment, rule="B3/S23"):
 p5 = json.load(open(os.path.join(DATA, "pillar5_results.json")))
 p6 = json.load(open(os.path.join(DATA, "pillar6_results.json")))
 p7 = json.load(open(os.path.join(DATA, "pillar7_results.json")))
+p9 = json.load(open(os.path.join(DATA, "pillar9_results.json")))
+p10 = json.load(open(os.path.join(DATA, "pillar10_results.json")))
 sp_sl = json.load(open(os.path.join(DATA, "special_still_lifes.json")))
 
 exported = []
@@ -218,6 +220,36 @@ for r_entry in p7["rules"]:
         fp = os.path.join(d, f"{r_tag}_gate_{g['kind']}_{gi+1}.rle")
         with open(fp, "w", encoding="utf-8") as f:
             f.write(f"#N {rule} {g['kind']} Gate\n#C Pillar 7 automated collision gate: {g['kind']} vs {g['target']}\nx = {g['rle_w']}, y = {g['rle_h']}, rule = {rule}\n{g['rle']}\n")
+        exported.append((fp, "nonempty_run", 40))
+
+# --- 4. Phase III Pillar 9: Record Deletion/Insertion Still Lifes ---
+top_del9 = p9["strict_top_del"][0]
+d9 = os.path.join(PAT_DIR, "b3s23_self_repair")
+fp9_del = os.path.join(d9, "n15_record_4del_ceiling_breaker.rle")
+with open(fp9_del, "w", encoding="utf-8") as f:
+    f.write(f"#N N=15 Record 4-Deletion Self-Repairing Strict Still Life\n#C Pillar 9: breaks 2/N ceiling (rep1_del=4/15=26.67%).\nx = {top_del9['rle_w']}, y = {top_del9['rle_h']}, rule = B3/S23\n{top_del9['rle']}\n")
+exported.append((fp9_del, "still", 1))
+
+top_ins9 = p9["strict_top_ins"][0]
+fp9_ins = os.path.join(d9, "n12_record_4ins_still_life.rle")
+with open(fp9_ins, "w", encoding="utf-8") as f:
+    f.write(f"#N N=12 Record 4-Insertion Self-Repairing Strict Still Life\n#C Pillar 9: rep1_ins=4/12=33.33%.\nx = {top_ins9['rle_w']}, y = {top_ins9['rle_h']}, rule = B3/S23\n{top_ins9['rle']}\n")
+exported.append((fp9_ins, "still", 1))
+
+# --- 5. Phase III Pillar 10: Symmetric-Seed Alien Ships & Logic Gates ---
+for r_entry in p10["rules"]:
+    rule = r_entry["rule"]
+    r_tag = rule.replace("/", "_")
+    d = os.path.join(PAT_DIR, "alien_pareto_rules")
+    for si, sh in enumerate(r_entry["ships"][:3]):
+        fp = os.path.join(d, f"{r_tag}_p10_ship_{si+1}_p{sh['period']}_pop{sh['pop']}.rle")
+        with open(fp, "w", encoding="utf-8") as f:
+            f.write(f"#N {rule} Symmetric-Seed Spaceship #{si+1}\n#C Pillar 10: P={sh['period']}, vel={sh['vel']}, pop={sh['pop']}\nx = {sh['rle_w']}, y = {sh['rle_h']}, rule = {rule}\n{sh['rle']}\n")
+        exported.append((fp, "ship_check", (sh["period"], tuple(sh["vel"]))))
+    for gi, g in enumerate(r_entry["gates"][:3]):
+        fp = os.path.join(d, f"{r_tag}_p10_gate_{g['kind']}_{gi+1}.rle")
+        with open(fp, "w", encoding="utf-8") as f:
+            f.write(f"#N {rule} {g['kind']} Gate\n#C Pillar 10 logic gate: {g['kind']} vs {g['target']}\nx = {g['rle_w']}, y = {g['rle_h']}, rule = {rule}\n{g['rle']}\n")
         exported.append((fp, "nonempty_run", 40))
 
 # ============================================================================

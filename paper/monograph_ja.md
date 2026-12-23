@@ -1,4 +1,4 @@
-﻿# 鞫ょ虚繝ｩ繧､繝輔ご繝ｼ繝縺ｮ蜴ｳ蟇・炊隲悶・蜿榊ｿ憺溷ｺｦ隲悶・65,536繝ｫ繝ｼ繝ｫ螳・ｮ吶・螳悟・蝨ｰ蝗ｳ・・譛ｬ譟ｱ邨ｱ蜷医Δ繝弱げ繝ｩ繝包ｼ・
+﻿# 鞫ょ虚繝ｩ繧､繝輔ご繝ｼ繝縺ｮ蜴ｳ蟇・炊隲悶・蜿榊ｿ憺溷ｺｦ隲悶・65,536繝ｫ繝ｼ繝ｫ螳・ｮ吶・螳悟・蝨ｰ蝗ｳ・・1譛ｬ譟ｱ邨ｱ蜷医Δ繝弱げ繝ｩ繝包ｼ・
 > [!IMPORTANT]
 > 譛ｬ繝｢繝弱げ繝ｩ繝輔・縲・*4縺､縺ｮ蜴ｳ蟇・焚蟄ｦ螳夂炊・亥ｮ夂炊1窶・・・*縲・*OEIS A019473 蜈ｨ1,082遞ｮ・・N=4 \dots 14$・峨・1繝薙ャ繝医・2繝薙ャ繝郁先ｧ繧ｻ繝ｳ繧ｵ繧ｹ**縲・*17遞ｮ縺ｮ謖ｯ蜍募ｭ舌・螳・ｮ呵飴縺ｮ Winfree 菴咲嶌繝ｪ繧ｻ繝・ヨ譖ｲ邱・(PRC)**縲・*20,000繧ｹ繝ｼ繝怜渚蠢懃ｶｲ縺ｨ2菴薙げ繝ｩ繧､繝繝ｼ陦晉ｪ∵妙髱｢遨・*縲・*$L=64 \dots 512$ 譛蛾剞繧ｵ繧､繧ｺ繧ｹ繧ｱ繝ｼ繝ｪ繝ｳ繧ｰ**縲√♀繧医・ **蜈ｨ 65,536 繝ｫ繝ｼ繝ｫ螳・ｮ吶・邯ｲ鄒・噪蝨ｰ蝗ｳ縺ｨ逡ｰ譏滉ｺｺ螳・ｮ呵飴繝ｻ隲也炊繧ｲ繝ｼ繝郁・蜍慕匱隕・*繧堤ｵｱ蜷医＠縺溷次闡礼皮ｩｶ蝣ｱ蜻翫〒縺吶・
 ---
@@ -35,8 +35,23 @@
 
 ---
 
-## 5. 縲碁ｻ・≡繝ｫ繝ｼ繝医榊・髢九い繧ｻ繝・ヨ・医☆縺ｹ縺ｦ讀懆ｨｼ繝ｻ繝励ャ繧ｷ繝･貂医∩・・- **GitHub 繝ｪ繝昴ず繝医Μ**: `https://github.com/uk1su/life-game-research`
+## 5. Pillar 9窶・1・・/N 荳企剞遯∫ｴ繝ｻ蟇ｾ遘ｰ繧ｷ繝ｼ繝臥焚譏滉ｺｺ隲也炊繧ｲ繝ｼ繝医・8繝ｫ繝ｼ繝ｫ譎ｮ驕肴ｧ繧ｯ繝ｩ繧ｹ
+
+### 5.1 Pillar 9・壼ｮ夂炊 5・育┌髯宣｣邨・100% 蜑企勁菫ｮ蠕ｩ繧ｿ繧､繝ｪ繝ｳ繧ｰ・峨→ $N=15$ 荳企剞遯∫ｴ
+- **螳夂炊 5・育┌髯宣｣邨・100% 蜑企勁菫ｮ蠕ｩ繧ｿ繧､繝ｪ繝ｳ繧ｰ縺ｮ蟄伜惠・・*・・4\times 6$ 蜻ｨ譛溘・繝峨Α繝主ｸよ收讓｡讒假ｼ・obobo$obobo$bobobo$bobobo!`・峨・縲∽ｺ偵＞縺ｫ蟄､遶九＠縺・$2\times 2$ 繝悶Ο繝・け繧剃ｸ蛻・性縺ｾ縺ｪ縺・腰荳繝｢繝ｼ繧｢騾｣邨舌↑辟｡髯仙ｹｳ髱｢繝代ち繝ｼ繝ｳ縺ｧ縺ゅｊ縺ｪ縺後ｉ縲・*縺吶∋縺ｦ縺ｮ逕溘そ繝ｫ・・2/12 = 100%・峨′ 1 繧ｹ繝・ャ繝励〒閾ｪ霄ｫ縺ｮ蜑企勁繧剃ｿｮ蠕ｩ**縺吶ｋ縲ゅ％繧後・螳夂炊 4 縺ｫ縺翫￠繧九梧怏髯先ｧ縲堺ｻｮ螳壹′譛ｬ雉ｪ逧・〒縺ゅｋ縺薙→繧堤､ｺ縺吝宍蟇・ｧ区・蜿堺ｾ九〒縺ゅｋ縲ゅ＆繧峨↓ $5\times 5$ 繝医・繝ｩ繧ｹ縺ｧ縺ｯ謖ｿ蜈･菫ｮ蠕ｩ蟇・ｺｦ **150%・・15/10`・・* 繧帝＃謌舌☆繧九・- **$N=15$ 縺ｫ縺翫￠繧・$2/N$ 荳企剞遯∫ｴ**・・N=4 \dots 14$ 縺ｧ隕ｳ貂ｬ縺輔ｌ縺・$2/N$ 荳企剞繧堤ｴ繧翫・*$N=15$・・2ob2o$2obo$3bo$3bob2o$2b2ob2o!`・峨〒 `rep1_del = 4`・・6.67%・・* 繧帝＃謌舌☆繧句宍蟇・撕豁｢迚ｩ菴薙ｒ逋ｺ隕九＠縺滂ｼ・long_ship` 縺ｮ $2/8 = 25.0\%$ 繧呈峩譁ｰ・峨・
+![Pillar 9 Repair Density Bounds](../figures/fig9_repair_density_bounds.png)
+
+### 5.2 Pillar 10・壼ｯｾ遘ｰ繧ｷ繝ｼ繝峨↓繧医ｋ逡ｰ譏滉ｺｺ螳・ｮ呵飴繝ｻ隲也炊繧ｲ繝ｼ繝医・諡｡蜈・蜷・Ν繝ｼ繝ｫ 36,000 蛟九・蟇ｾ遘ｰ繧ｷ繝ｼ繝画爾邏｢縺ｫ繧医ｊ縲・*`B378/S134`** 縺ｧ **7 繧ｻ繝ｫ $c/4$ 螳・ｮ呵飴**・・bo$bo$$3o$$obo!`・峨・**14 繧ｻ繝ｫ $c/5$ 螳・ｮ呵飴**・・b3o$2obo$o$o$2obo$b3o!`・峨・**2 闊ｹ 90ﾂｰ 蛛丞髄繧ｲ繝ｼ繝・*縲・*`B3578/S12678`** 縺ｨ **`B358/S1267`** 縺ｧ蜷・・**9 繧ｻ繝ｫ $c/3$ 螳・ｮ呵飴**縲・*`B38/S2378`** 縺ｧ **15 蛟九・螟壽叛蜃ｺ繧ｷ繝ｼ繝・*繝ｻ**繧ｼ繝ｭ谿矩ｪｸ繧ｰ繝ｩ繧､繝繝ｼ荵礼ｮ励ご繝ｼ繝・*繧堤匱隕九＠縺溘・
+![Pillar 10 Alien Engineering Gates](../figures/fig10_alien_engineering_gates.png)
+
+### 5.3 Pillar 11・・ 繝ｫ繝ｼ繝ｫ $H \times C$ 譎ｮ驕肴ｧ繧ｯ繝ｩ繧ｹ縺ｮ遒ｺ遶・莉｣陦ｨ 8 繝ｫ繝ｼ繝ｫ・郁ｨ・640 繝ｩ繝ｳ・峨・ $256\times 256$ 繝医・繝ｩ繧ｹ謗・ｼ輔↓繧医ｊ縲・*繧ｳ繝ｳ繧ｦ繧ｧ繧､譌・5 繝ｫ繝ｼ繝ｫ縺吶∋縺ｦ縺・$H \times C$ 蟷ｳ髱｢荳翫〒蜷御ｸ縺ｮ譎ｮ驕阪い繝ｼ繝・ｼ・C_{\text{JS}} \approx 0.263 \sim 0.269$・峨↓蜿取據縺吶ｋ**荳譁ｹ縲∫焚譏滉ｺｺ `B3578/S12678` 縺ｯ $p_c = 4.83\times 10^{-3}$ 縺ｧ $\chi_\rho = 12.270$ 縺ｮ驪ｭ縺・ｻ｢遘ｻ繧堤､ｺ縺吶％縺ｨ繧貞ｮ溯ｨｼ縺励◆縲・
+![Pillar 11 Perturbed Universality Class](../figures/fig11_perturbed_universality_HC.png)
+
+---
+
+## 6. 縲碁ｻ・≡繝ｫ繝ｼ繝医榊・髢九い繧ｻ繝・ヨ・医☆縺ｹ縺ｦ讀懆ｨｼ繝ｻ繝励ャ繧ｷ繝･貂医∩・・- **Zenn 蜈ｬ髢玖ｨ倅ｺ・*: `https://zenn.dev/uk1s/articles/ae141d34cfe50b`
+- **GitHub 繝ｪ繝昴ず繝医Μ**: `https://github.com/uk1su/life-game-research`
 - **繝悶Λ繧ｦ繧ｶ繝・Δ (GitHub Pages)**: [docs/index.html](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/docs/index.html)
-- **迢ｬ遶区､懆ｨｼ繝ｭ繧ｰ (38/38 RLE PASS)**: [VERIFICATION_LOG.md](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/VERIFICATION_LOG.md)
+- **迢ｬ遶区､懆ｨｼ繝ｭ繧ｰ (57/57 RLE PASS)**: [VERIFICATION_LOG.md](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/VERIFICATION_LOG.md)
 - **謚慕ｨｿ繝ｻ蜈ｬ髢狗畑繝代ャ繧ｱ繝ｼ繧ｸ**: [conwaylife_forum_post.md](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/publications/conwaylife_forum_post.md), [reddit_showcase.md](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/publications/reddit_showcase.md), [zenn_article_ja.md](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/publications/zenn_article_ja.md), [ipsj_abstract_ja.md](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/publications/ipsj_abstract_ja.md), [.zenodo.json](file:///C:/Users/koto/.gemini/antigravity/scratch/life-game-research/.zenodo.json)
 

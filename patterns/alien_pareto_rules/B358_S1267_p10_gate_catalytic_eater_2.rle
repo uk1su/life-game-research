@@ -1,0 +1,4 @@
+#N B358/S1267 catalytic_eater Gate
+#C Pillar 10 logic gate: catalytic_eater vs ash2_p1_pop2
+x = 7, y = 24, rule = B358/S1267
+2obo$4o$b2o$$$$$$$$$$$$$$$$$$$$5bo$6bo!

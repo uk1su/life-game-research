@@ -1,0 +1,4 @@
+#N B38/S2378 catalytic_eater Gate
+#C Pillar 10 logic gate: catalytic_eater vs ash1_p1_pop4
+x = 22, y = 27, rule = B38/S2378
+19bobo$19b2o$20bo$$$$$$$$$$$$$$$$$$$$$$$2o$2o!

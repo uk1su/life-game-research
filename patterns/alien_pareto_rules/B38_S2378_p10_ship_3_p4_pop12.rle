@@ -1,0 +1,4 @@
+#N B38/S2378 Symmetric-Seed Spaceship #3
+#C Pillar 10: P=4, vel=[0, 2], pop=12
+x = 5, y = 4, rule = B38/S2378
+2b2o$2ob2o$4o$b2o!

@@ -1,0 +1,4 @@
+#N B378/S134 two_ship_deflect Gate
+#C Pillar 10 logic gate: two_ship_deflect vs ship_rot90
+x = 19, y = 27, rule = B378/S134
+obo$2bob2o$obo$$$$$$$$$$$$$$$$$$$$15b3o$16bo$15b3o$14bo3bo$15bobo!
