@@ -1,0 +1,4 @@
+#N N=14 Multi-Step Regenerator #1 (Perturbed)
+#C Discovered in Pillar 5 OEIS N<=14 census; flip=ins(0,-1), heals in tau=24 steps.
+x = 8, y = 4, rule = B3/S23
+ob2ob2o$bobobobo$bobobobo$2bo3bo!

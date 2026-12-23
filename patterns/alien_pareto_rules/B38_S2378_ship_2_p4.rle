@@ -1,0 +1,4 @@
+#N B38/S2378 Spaceship #2
+#C Discovered in Pillar 7: P=4, vel=[-2, 0], pop=12
+x = 4, y = 5, rule = B38/S2378
+bo$3o$ob2o$b3o$b2o!

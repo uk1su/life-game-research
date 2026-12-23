@@ -1,0 +1,29 @@
+{
+  "title": "Perturbed Conway's Game of Life: Exact Self-Repair Theorems, Coupled Kinetic Stabilization, and Exhaustive 65,536-Rule Cartography",
+  "upload_type": "dataset",
+  "description": "An 8-pillar mathematical and computational monograph on Perturbed Conway's Game of Life (B3/S23) and all 65,536 vacuum-preserving outer-totalistic cellular automata (0,1 not in B). Includes formal local proofs of Theorems 1-4, exhaustive 1-bit and 2-bit self-repair censuses across OEIS A019473 (N=4..14, 1,082 species), Winfree phase-resetting curves for oscillators and spaceships, automated alien spaceship and collision-gate discovery across non-Conway propagating rules, multi-lattice finite-size scaling (L=64..512), verified Golly RLEs, and an interactive HTML5 browser explorer.",
+  "creators": [
+    {
+      "name": "uk1su",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "Conway's Game of Life",
+    "cellular automata",
+    "perturbed cellular automata",
+    "self-repair",
+    "OEIS A019473",
+    "phase resetting curve",
+    "finite-size scaling",
+    "spaceships"
+  ],
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/uk1su/life-game-research",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

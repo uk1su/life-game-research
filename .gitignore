@@ -1,5 +1,6 @@
 *.exe
 *.pdb
+bin/
 __pycache__/
 *.pyc
 target/

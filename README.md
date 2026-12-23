@@ -1,45 +1,57 @@
-# 摂動ライフゲームの厳密理論・反応速度論・65,536ルール宇宙の完全地図
-**Exact Perturbation Theory, Coupled Kinetic Stabilization, and Exhaustive 65,536-Rule Cartography of Conway's Game of Life**
+# 摂動ライフゲームの厳密理論・反応速度論・8本柱統合研究モノグラフ
+**Perturbed Conway's Game of Life: Exact Self-Repair Theorems, Winfree Phase Resetting, Coupled Kinetic Stabilization, Finite-Size Scaling, and Exhaustive 65,536-Rule Cartography**
 
-本研究プロジェクトは、John H. Conway のライフゲーム（**B3/S23**）および真空保存型 outer-totalistic セルオートマトン全体（$0,1 \notin B$ の全 **65,536 ルール**）を対象に、**厳密数学定理・16並列 Rust ビットボード網羅計算・反応速度論・有限ノイズ相図**を統合した原著研究リポジトリです。
+[![Verification](https://img.shields.io/badge/RLE_Verification-38%2F38_PASS-brightgreen)](VERIFICATION_LOG.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
----
-
-## 主要な研究成果 (Key Discoveries)
-
-1. **厳密自己修復定理（定理 1–3）と OEIS A019473 全463種（$N=4 \dots 13$）完全センサス**
-   - $0, 1 \notin B$ の **65,536 ルール**が有限パターンを許容する完全宇宙であることを証明（定理1）。
-   - B3/S23 静止物体の1ステップ削除（定理2）・挿入（定理3）自己修復の必要十分条件を定式化し、OEIS A019473 の全463種（$N=4 \dots 13$）を厳密検証（定理2との不一致 **0件**）。
-   - **最小有限1ステップ挿入自己修復物体は $N=10$**（`OO.OO / OO.O. / ...O. / ...OO`）、**最小多ステップ自己修復物体は $N=9$ の `hat`**（$\tau=2$ ステップで上下反転復元）であることを実証。
-2. **自然アッシュ反応網と2体グライダー衝突による動的安定化**
-   - 20,000 スープ（18,285 収束, 38種）と厳密1ビット摂動ネットワークから、`beehive` が超臨界自己触媒（$M_{XX}=2.947, R_0^{\text{obj}}=7.474$）であることを発見。
-   - 上位25静止種 $\times$ グライダーの厳密2体非弾性衝突断面積 $W_{\text{inel}}$ を計算し、グライダー衝突が `beehive` を 100% 破壊する一方 `block` を 16.7% 触媒生残させるため、結合系では `block` / `blinker` 優位へ反転（`beehive` 46.0% $\to$ 20.8%）し、$256\times 256$ トーラス実測値と整合することを解明。
-3. **$256 \times 256$ 有限ノイズ相図と統計複雑性の確率共鳴**
-   - 24点のノイズ率 $p \in [10^{-6}, 10^{-1}]$ 掃引により、$p_c \approx 3.01 \times 10^{-3}$ で密度の非単調ディップと感受率ピーク $\chi_\rho = 2.548$ を観測。
-   - LMC 統計複雑性 $C_{\text{JS}}$ は **$p_{\text{opt}} \approx 1.35 \times 10^{-2}$ で確率共鳴極大 `0.27280`** をとる。
-4. **全 65,536 ルール宇宙の完全地図作成**
-   - 消滅 2,663 (4.1%)・アッシュ凝縮 18,184 (27.7%)・乱流 1,433 (2.2%)・爆発 43,256 (66.0%) に完全分類。
-   - B3/S23 は局所エントロピー単体では中位（8,003/18,184）だが、$(H_{\text{out}}^{\text{native}}, p_{\text{crit}}, p_{\text{prop}}, p_{\text{mut}})$ の **4次元パレート・フロンティア（全65,536中わずか21ルール = 上位0.032%）** 上に位置。
-   - 不変6種コア保存 256 ルール部分多様体（$0 \notin S$）では厳密 **第6位 / 256（上位 2.34%）**。
+> **インタラクティブ・ブラウザデモ (GitHub Pages)**: [https://uk1su.github.io/life-game-research/](https://uk1su.github.io/life-game-research/)（`docs/index.html`）  
+> **独立ゼロトラスト検証ログ**: [VERIFICATION_LOG.md](VERIFICATION_LOG.md)（全定理・OEIS 全1,082種・全38本の `.rle`・全JSONのSHA-256）
 
 ---
 
-## 図版ギャラリー (Figures)
+## 8つの研究の柱 (8 Pillars of Discovery)
 
-| Pillar 1: 厳密静止物体ロバスト性 | Pillar 2: 反応網と2体衝突断面積 |
-| :---: | :---: |
-| ![Pillar 1](figures/fig1_still_life_robustness.png) | ![Pillar 2](figures/fig2_reaction_network_and_cross_sections.png) |
+| Pillar | 内容 | 主な新発見 | 図版 / データ |
+| --- | --- | --- | --- |
+| **Pillar 1** | 定理1–3 & OEIS $N=4\dots 13$ | 最小1ステップ挿入修復 $N=10$、最小多ステップ修復 $N=9$ (`hat`) | [`fig1`](figures/fig1_still_life_robustness.png) |
+| **Pillar 2** | 20,000スープ反応網 & 2体衝突 | `beehive` の超臨界暴走 ($M_{XX}=2.947$) をグライダー衝突が抑制 | [`fig2`](figures/fig2_reaction_network_and_cross_sections.png) |
+| **Pillar 3** | $256\times 256$ 有限ノイズ相図 | $p_c \approx 3.01\times 10^{-3}$ で感受率ピーク、$p_{\text{opt}} \approx 1.35\times 10^{-2}$ で $C_{\text{JS}}$ 極大 | [`fig3`](figures/fig3_perturbed_phase_diagram_HC.png) |
+| **Pillar 4** | 全 65,536 ルール宇宙地図 | B3/S23 は4次元パレート最適 **21ルール（上位0.032%）** に属する | [`fig4`](figures/fig4_65536_rule_universe_cartography.png) |
+| **Pillar 5** | **定理4一意性 & $N=14$ & 2ビット耐性** | 100%削除修復は `Block` が唯一 (`176,679`ノード反例0)。`Boat` は0%(1-bit)→**8.66%(2-bit)** | [`fig5`](figures/fig5_n15_and_2bit_fault_tolerance.png) |
+| **Pillar 6** | **振動子・宇宙船の Winfree PRC** | `Quadpole` で $\Delta\phi=1$ 位相リセット。宇宙船修復率はサイズで単調増 (`Glider` 1.54%→`HWSS` 8.84%) | [`fig6`](figures/fig6_winfree_phase_resetting.png) |
+| **Pillar 7** | **異星人宇宙船・衝突ゲート自動発見** | `B378/S134` で新 $c/4$ 宇宙船＋反射器・イーター、計 **55** 伝播ルールを特定 | [`fig7`](figures/fig7_alien_pareto_universes.png) |
+| **Pillar 8** | **$L=64\dots 512$ FSS & 反応フットプリント** | $\chi_\rho$ 非発散（滑らかなクロスオーバー）、`beehive` 反応面積 $1,202$ セル | [`fig8`](figures/fig8_fss_and_nonlinear_kinetics.png) |
 
-| Pillar 3: $256\times 256$ 相図と $H \times C$ 平面 | Pillar 4: 全 65,536 ルール宇宙地図 |
+---
+
+## アニメーションプレビュー (Looping GIFs)
+
+| Pillar 1 & 5: 多ステップ自己修復 (`hat`) | Pillar 6: Winfree 位相リセット (`quadpole`) |
 | :---: | :---: |
-| ![Pillar 3](figures/fig3_perturbed_phase_diagram_HC.png) | ![Pillar 4](figures/fig4_65536_rule_universe_cartography.png) |
+| ![Anim 1](figures/animations/anim1_multistep_self_healing.gif) | ![Anim 2](figures/animations/anim2_winfree_phase_resetting.gif) |
+
+| Pillar 7: 異星人 `B378/S134` $c/4$ 宇宙船 | Pillar 3: 確率共鳴 (`p=1.35e-2`) |
+| :---: | :---: |
+| ![Anim 3](figures/animations/anim3_alien_pareto_spaceships.gif) | ![Anim 4](figures/animations/anim4_perturbed_stochastic_resonance.gif) |
+
+---
+
+## 「黄金ルート」公開キット (`publications/` & GitHub Pages & Zenodo)
+- **ConwayLife.com フォーラム投稿案**: [`publications/conwaylife_forum_post.md`](publications/conwaylife_forum_post.md)（LifeViewer `[code]` RLE 付き）
+- **Reddit (`r/gameoflife` / `r/cellular_automata`)**: [`publications/reddit_showcase.md`](publications/reddit_showcase.md)
+- **Zenn 技術解説記事**: [`publications/zenn_article_ja.md`](publications/zenn_article_ja.md)
+- **情報処理学会 (IPSJ) 研究会予稿構成**: [`publications/ipsj_abstract_ja.md`](publications/ipsj_abstract_ja.md)
+- **Zenodo DOI / 引用メタデータ**: [`.zenodo.json`](.zenodo.json), [`CITATION.cff`](CITATION.cff)（GitHub Releases を Zenodo と連携すれば即座に DOI が発行されます）
+- **GitHub Pages 有効化手順**: リポジトリの `Settings -> Pages -> Source: Deploy from a branch -> Branch: main /docs` を選択するだけで `https://uk1su.github.io/life-game-research/` が公開されます。
 
 ---
 
 ## ディレクトリ構成
-
-- [`paper/monograph_ja.md`](paper/monograph_ja.md) — 日本語研究モノグラフ全文
-- `src/` — Rust 64bit 並列計算エンジン（`pillar1_still_lifes.rs`, `pillar2_ecosystem.rs`, `pillar3_phase_diagram.rs`, `pillar4_rule_universe.rs`）
-- `scripts/` — Python 解析・作図スクリプト（`extract_special_still_lifes.py`, `analyze_and_plot.py`, `reproduce_all.ps1`）
-- `data/` — 全実験の厳密 JSON データ（`pillar1_results.json` 〜 `pillar4_results.json`, `special_still_lifes.json`, `kinetic_synthesis.json`）
-- `figures/` — 300 DPI 論文図版 4枚
+- [`paper/monograph_ja.md`](paper/monograph_ja.md) — 8本柱完全版・日本語研究モノグラフ
+- [`VERIFICATION_LOG.md`](VERIFICATION_LOG.md) — 全定理・OEIS・38本RLE・SHA-256 検証ログ
+- `patterns/` — Golly / LifeViewer 互換 `.rle` パターン集（38本）
+- `src/` — Rust 64bit 並列計算エンジン（`pillar1` 〜 `pillar8`）
+- `scripts/` — Python 検証・解析・作図・GIF生成スクリプト & `reproduce_all.ps1`
+- `data/` — 全実験の厳密 JSON データ
+- `figures/` — 300 DPI 図版 8枚 (`fig1`〜`fig8`) + アニメーション GIF 4枚
+- `docs/` — GitHub Pages 用インタラクティブ HTML5 ブラウザシミュレータ (`index.html`)

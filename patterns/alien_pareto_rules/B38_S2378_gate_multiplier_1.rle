@@ -1,0 +1,4 @@
+#N B38/S2378 multiplier Gate
+#C Pillar 7 automated collision gate: multiplier vs ash_1_p1_pop4
+x = 21, y = 24, rule = B38/S2378
+20bo$18b2o$19b2o$$$$$$$$$$$$$$$$$$$$2o$2o!

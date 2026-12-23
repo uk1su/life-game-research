@@ -1,0 +1,4 @@
+#N B36/S237 reflector Gate
+#C Pillar 7 automated collision gate: reflector vs ash_5_p1_pop5
+x = 25, y = 21, rule = B36/S237
+23b2o$22bobo$23bo$$$$$$$$$$$$$$$$2o$b2o$o!

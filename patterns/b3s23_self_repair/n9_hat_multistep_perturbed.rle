@@ -1,0 +1,4 @@
+#N N=9 Hat Multi-Step Repair (Perturbed t=0)
+#C Perturbed at (2,2); flips and heals back to exact N=9 Hat at t=2.
+x = 5, y = 4, rule = B3/S23
+2ob2o$bobo$b3o$2bo!

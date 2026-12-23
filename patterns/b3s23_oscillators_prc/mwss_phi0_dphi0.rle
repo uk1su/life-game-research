@@ -1,0 +1,4 @@
+#N mwss Winfree PRC Perturbed (dPhi=0)
+#C Pillar 6: phi=0, flip=ins(-1,4), pure=True, delta_phi=0, tau=2.
+x = 6, y = 6, rule = B3/S23
+4bo$3bo$bo3bo$o$o4bo$5o!

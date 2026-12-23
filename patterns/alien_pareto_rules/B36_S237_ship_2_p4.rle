@@ -1,0 +1,4 @@
+#N B36/S237 Spaceship #2
+#C Discovered in Pillar 7: P=4, vel=[2, 0], pop=12
+x = 4, y = 5, rule = B36/S237
+b2o$3o$2obo$b3o$2bo!

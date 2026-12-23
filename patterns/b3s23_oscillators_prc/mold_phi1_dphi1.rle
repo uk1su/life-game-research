@@ -1,0 +1,4 @@
+#N mold Winfree PRC Perturbed (dPhi=1)
+#C Pillar 6: phi=1, flip=ins(3,2), pure=False, delta_phi=1, tau=417.
+x = 9, y = 9, rule = B3/S23
+4bo$4bo$4bo$$3o3b3o$$4bo$2bobo$4bo!

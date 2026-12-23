@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perturbed Game of Life &amp; 65,536-Rule Discovery Explorer</title>
+<style>
+  :root {
+    --bg: #0f172a; --panel: #1e293b; --border: #334155;
+    --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8;
+    --green: #34d399; --red: #f87171; --amber: #fbbf24;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); display: flex; height: 100vh; overflow: hidden; }
+  aside { width: 330px; background: var(--panel); border-right: 1px solid var(--border); display: flex; flex-direction: column; overflow-y: auto; padding: 14px; gap: 12px; }
+  main { flex: 1; display: flex; flex-direction: column; }
+  header { padding: 10px 16px; background: var(--panel); border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  h1 { font-size: 1.02rem; font-weight: 700; color: var(--accent); }
+  .sub { font-size: 0.78rem; color: var(--muted); }
+  .btn { background: #334155; color: var(--text); border: 1px solid #475569; padding: 6px 11px; border-radius: 6px; cursor: pointer; font-size: 0.82rem; font-weight: 600; }
+  .btn:hover { background: #475569; }
+  .btn.primary { background: #0284c7; border-color: #0ea5e9; }
+  .btn.primary:hover { background: #0369a1; }
+  .btn.active { background: #059669; border-color: #10b981; }
+  input[type="text"], textarea { background: #0f172a; color: var(--text); border: 1px solid var(--border); border-radius: 5px; padding: 5px 8px; font-family: ui-monospace, Consolas, monospace; font-size: 0.8rem; }
+  .preset-group { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-top: 4px; font-weight: 700; }
+  .preset-btn { text-align: left; width: 100%; background: #0f172a; border: 1px solid var(--border); color: var(--text); padding: 7px 9px; border-radius: 6px; cursor: pointer; font-size: 0.79rem; }
+  .preset-btn:hover { border-color: var(--accent); }
+  .preset-btn small { display: block; color: var(--muted); font-size: 0.71rem; margin-top: 2px; }
+  #canvas-wrap { flex: 1; position: relative; background: #0b1120; overflow: hidden; }
+  canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+  #status-bar { padding: 8px 16px; background: var(--panel); border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; font-family: ui-monospace, Consolas, monospace; }
+  .badge { padding: 2px 8px; border-radius: 999px; font-weight: 700; font-size: 0.75rem; }
+  .b-ok { background: rgba(52,211,153,0.18); color: var(--green); border: 1px solid var(--green); }
+  .b-warn { background: rgba(251,191,36,0.18); color: var(--amber); border: 1px solid var(--amber); }
+  .b-diff { background: rgba(248,113,113,0.18); color: var(--red); border: 1px solid var(--red); }
+  label { font-size: 0.78rem; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+</style>
+</head>
+<body>
+<aside>
+  <div>
+    <h1>Perturbed GoL Lab</h1>
+    <div class="sub">Pillars 1–8 Interactive Verifier &amp; RLE Showcase</div>
+  </div>
+  <div style="display:flex;gap:6px;align-items:center;">
+    <label>Rule <input id="rule-input" type="text" value="B3/S23" style="width:105px;"></label>
+    <button class="btn" onclick="applyRule()">Set</button>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5px;">
+    <div class="preset-group">Pillar 1 &amp; 5: B3/S23 Self-Repair</div>
+    <button class="preset-btn" onclick="loadPreset('n10_ins')">N=10 Minimal 1-Step Insertion Healer<small>Perturbed at y=(1,5); repairs at t=1 (Thm 3)</small></button>
+    <button class="preset-btn" onclick="loadPreset('n9_hat')">N=9 Hat Multi-Step Healer<small>Perturbed at (2,2); flips &amp; heals at t=2</small></button>
+    <button class="preset-btn" onclick="loadPreset('n5_boat')">N=5 Boat 2-Bit Swap Healer<small>0% 1-bit repair, 8.66% 2-bit repair!</small></button>
+    <div class="preset-group">Pillar 6: Winfree PRCs &amp; Spaceships</div>
+    <button class="preset-btn" onclick="loadPreset('quadpole_prc')">Quadpole (P2) Winfree Phase Reset<small>1-bit flip induces exact Δφ = 1 shift</small></button>
+    <button class="preset-btn" onclick="loadPreset('hwss_heal')">HWSS (N=13) In-Flight Self-Repair<small>8.84% 1-bit recovery while moving c/2</small></button>
+    <div class="preset-group">Pillar 7: Alien &amp; Pareto Universes</div>
+    <button class="preset-btn" onclick="loadPreset('b378_ship')">B378/S134: Alien c/4 Ortho Ship<small>8-cell spaceship in #1 alien propagator</small></button>
+    <button class="preset-btn" onclick="loadPreset('b3578_ship')">B3578/S12678: Alien c/3 Ortho Ship<small>6-cell spaceship (2bo$bo$2o$obo!)</small></button>
+    <button class="preset-btn" onclick="loadPreset('b358_ship')">B358/S1267: Alien c/3 Ortho Ship<small>6-cell spaceship (o2bo$b2o$2o!)</small></button>
+    <button class="preset-btn" onclick="loadPreset('b38_mult')">B38/S2378: Glider Multiplier Gate<small>Glider + Block → 2 Gliders (0 ash)</small></button>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:5px;margin-top:4px;">
+    <div class="preset-group">RLE Import / Export</div>
+    <textarea id="rle-box" rows="5" placeholder="Paste RLE here..."></textarea>
+    <div style="display:flex;gap:6px;">
+      <button class="btn primary" style="flex:1;" onclick="importRLE()">Load RLE</button>
+      <button class="btn" style="flex:1;" onclick="copyRLE()">Copy RLE</button>
+    </div>
+  </div>
+</aside>
+<main>
+  <header>
+    <button id="play-btn" class="btn primary" onclick="togglePlay()">Play</button>
+    <button class="btn" onclick="stepOnce()">Step</button>
+    <button class="btn" onclick="resetSim()">Reset</button>
+    <label>Speed <input id="speed-rng" type="range" min="1" max="30" value="8"></label>
+    <label><input id="ghost-chk" type="checkbox" checked> Ghost Reference Overlay</label>
+    <label><input id="pert-chk" type="checkbox" checked> Click-to-Perturb (vs Draw)</label>
+  </header>
+  <div id="canvas-wrap"><canvas id="cv"></canvas></div>
+  <div id="status-bar">
+    <div id="stats">t = 0 | pop = 0 | rule = B3/S23</div>
+    <div id="heal-badge" class="badge b-ok">UNPERTURBED</div>
+  </div>
+</main>
+<script>
+const PRESETS = {
+  n10_ins: { rule: "B3/S23", rle: "x = 6, y = 4, rule = B3/S23\n2ob2o$2obobo$3bobo$3b2o!" },
+  n9_hat: { rule: "B3/S23", rle: "x = 5, y = 4, rule = B3/S23\n2ob2o$bobob$b3ob$2bo!" },
+  n5_boat: { rule: "B3/S23", rle: "x = 4, y = 4, rule = B3/S23\no$2bo$bobo$2bo!" },
+  quadpole_prc: { rule: "B3/S23", rle: "x = 7, y = 8, rule = B3/S23\nbo$2o$obo$$2bobo$$4bobo$5b2o!" },
+  hwss_heal: { rule: "B3/S23", rle: "x = 7, y = 5, rule = B3/S23\n3b2o$bo4bo$o$o5bo$6o!" },
+  b378_ship: { rule: "B378/S134", rle: "x = 3, y = 5, rule = B378/S134\nobo$obo$obo$bo$bo!" },
+  b3578_ship: { rule: "B3578/S12678", rle: "x = 3, y = 4, rule = B3578/S12678\n2bo$bo$2o$obo!" },
+  b358_ship: { rule: "B358/S1267", rle: "x = 4, y = 3, rule = B358/S1267\no2bo$b2o$2o!" },
+  b38_mult: { rule: "B38/S2378", rle: "x = 21, y = 24, rule = B38/S2378\n20bo$18b2o$19b2o19$2o$2o!" }
+};
+
+let B = new Set([3]), S = new Set([2,3]), ruleStr = "B3/S23";
+let live = new Set(), ghost = new Set(), initLive = new Set();
+let gen = 0, playing = false, timer = null, cellSize = 18, camX = -10, camY = -10, perturbed = false;
+
+const key = (r, c) => `${r},${c}`;
+const unkey = k => k.split(",").map(Number);
+
+function parseRule(rs) {
+  const m = rs.trim().match(/^B([0-8]*)\/S([0-8]*)$/i);
+  if (!m) return false;
+  B = new Set([...m[1]].map(Number));
+  S = new Set([...m[2]].map(Number));
+  ruleStr = `B${[...B].sort().join("")}/S${[...S].sort().join("")}`;
+  document.getElementById("rule-input").value = ruleStr;
+  return true;
+}
+function applyRule() { if (!parseRule(document.getElementById("rule-input").value)) alert("Use format B3/S23"); draw(); }
+
+function stepSet(set) {
+  const cnt = new Map();
+  for (const k of set) {
+    const [r, c] = unkey(k);
+    for (let dr = -1; dr <= 1; dr++) for (let dc = -1; dc <= 1; dc++) {
+      if (dr === 0 && dc === 0) continue;
+      const nk = key(r + dr, c + dc);
+      cnt.set(nk, (cnt.get(nk) || 0) + 1);
+    }
+  }
+  const nxt = new Set();
+  for (const [k, n] of cnt.entries()) {
+    if (set.has(k)) { if (S.has(n)) nxt.add(k); }
+    else if (B.has(n)) nxt.add(k);
+  }
+  return nxt;
+}
+
+function loadRLEText(txt) {
+  let r = 0, c = 0, num = "", rule = ruleStr;
+  const cells = new Set();
+  for (const raw of txt.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line || line.startsWith("#")) continue;
+    if (line.startsWith("x")) {
+      const rm = line.match(/rule\s*=\s*([^\s,]+)/i);
+      if (rm) rule = rm[1];
+      continue;
+    }
+    for (const ch of line) {
+      if (ch >= "0" && ch <= "9") num += ch;
+      else if (ch === "b" || ch === "o") {
+        const k = num ? parseInt(num) : 1; num = "";
+        if (ch === "o") for (let i = 0; i < k; i++) cells.add(key(r, c + i));
+        c += k;
+      } else if (ch === "$") {
+        const k = num ? parseInt(num) : 1; num = "";
+        r += k; c = 0;
+      } else if (ch === "!") break;
+    }
+  }
+  parseRule(rule);
+  live = new Set(cells); ghost = new Set(cells); initLive = new Set(cells);
+  gen = 0; perturbed = false;
+  centerCamera(); updateUI(); draw();
+}
+
+function loadPreset(id) {
+  const p = PRESETS[id];
+  document.getElementById("rle-box").value = p.rle;
+  loadRLEText(p.rle);
+}
+function importRLE() { loadRLEText(document.getElementById("rle-box").value); }
+function copyRLE() {
+  if (live.size === 0) return;
+  const pts = [...live].map(unkey);
+  const mr = Math.min(...pts.map(p => p[0])), mc = Math.min(...pts.map(p => p[1]));
+  const MR = Math.max(...pts.map(p => p[0])), MC = Math.max(...pts.map(p => p[1]));
+  let body = "";
+  for (let r = mr; r <= MR; r++) {
+    let row = "";
+    for (let c = mc; c <= MC; c++) row += live.has(key(r, c)) ? "o" : "b";
+    row = row.replace(/b+$/, "");
+    let cur = row[0] || "", cnt = 0, enc = "";
+    for (const ch of row) { if (ch === cur) cnt++; else { enc += (cnt > 1 ? cnt : "") + cur; cur = ch; cnt = 1; } }
+    if (cur) enc += (cnt > 1 ? cnt : "") + cur;
+    body += enc + (r === MR ? "!" : "$");
+  }
+  const rle = `x = ${MC - mc + 1}, y = ${MR - mr + 1}, rule = ${ruleStr}\n${body}`;
+  document.getElementById("rle-box").value = rle;
+  navigator.clipboard?.writeText(rle);
+}
+
+function centerCamera() {
+  const cv = document.getElementById("cv");
+  cv.width = cv.parentElement.clientWidth; cv.height = cv.parentElement.clientHeight;
+  if (live.size === 0) return;
+  const pts = [...live].map(unkey);
+  const mr = (Math.min(...pts.map(p => p[0])) + Math.max(...pts.map(p => p[0]))) / 2;
+  const mc = (Math.min(...pts.map(p => p[1])) + Math.max(...pts.map(p => p[1]))) / 2;
+  camX = mc - cv.width / (2 * cellSize);
+  camY = mr - cv.height / (2 * cellSize);
+}
+
+function stepOnce() {
+  live = stepSet(live);
+  ghost = stepSet(ghost);
+  gen++;
+  updateUI(); draw();
+}
+function resetSim() {
+  playing = false; clearInterval(timer); document.getElementById("play-btn").textContent = "Play";
+  live = new Set(initLive); ghost = new Set(initLive); gen = 0; perturbed = false;
+  updateUI(); draw();
+}
+function togglePlay() {
+  playing = !playing;
+  document.getElementById("play-btn").textContent = playing ? "Pause" : "Play";
+  clearInterval(timer);
+  if (playing) {
+    const fps = parseInt(document.getElementById("speed-rng").value);
+    timer = setInterval(stepOnce, Math.max(25, Math.floor(1000 / fps)));
+  }
+}
+
+function setsEqual(a, b) {
+  if (a.size !== b.size) return false;
+  for (const k of a) if (!b.has(k)) return false;
+  return true;
+}
+
+function updateUI() {
+  document.getElementById("stats").textContent = `t = ${gen} | pop = ${live.size} | ghost = ${ghost.size} | rule = ${ruleStr}`;
+  const b = document.getElementById("heal-badge");
+  if (!perturbed) { b.className = "badge b-ok"; b.textContent = "UNPERTURBED (Click cell to flip 1 bit)"; }
+  else if (setsEqual(live, ghost)) { b.className = "badge b-ok"; b.textContent = `EXACT SELF-REPAIR / PHASE LOCKED (t=${gen})`; }
+  else { b.className = "badge b-diff"; b.textContent = `PERTURBED / HEALING (Δcells active, t=${gen})`; }
+}
+
+function draw() {
+  const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+  cv.width = cv.parentElement.clientWidth; cv.height = cv.parentElement.clientHeight;
+  ctx.fillStyle = "#0b1120"; ctx.fillRect(0, 0, cv.width, cv.height);
+  const cols = Math.ceil(cv.width / cellSize) + 2, rows = Math.ceil(cv.height / cellSize) + 2;
+  const r0 = Math.floor(camY), c0 = Math.floor(camX);
+  ctx.strokeStyle = "#1e293b"; ctx.lineWidth = 1;
+  for (let i = 0; i <= cols; i++) {
+    const x = (c0 + i - camX) * cellSize; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, cv.height); ctx.stroke();
+  }
+  for (let j = 0; j <= rows; j++) {
+    const y = (r0 + j - camY) * cellSize; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(cv.width, y); ctx.stroke();
+  }
+  const showGhost = document.getElementById("ghost-chk").checked;
+  if (showGhost && perturbed) {
+    ctx.fillStyle = "rgba(52, 211, 153, 0.25)";
+    for (const k of ghost) {
+      const [r, c] = unkey(k);
+      ctx.fillRect((c - camX) * cellSize + 1, (r - camY) * cellSize + 1, cellSize - 2, cellSize - 2);
+    }
+  }
+  for (const k of live) {
+    const [r, c] = unkey(k);
+    ctx.fillStyle = (perturbed && !ghost.has(k)) ? "#f87171" : "#38bdf8";
+    ctx.fillRect((c - camX) * cellSize + 1, (r - camY) * cellSize + 1, cellSize - 2, cellSize - 2);
+  }
+}
+
+document.getElementById("cv").addEventListener("click", e => {
+  const rect = e.target.getBoundingClientRect();
+  const c = Math.floor(camX + (e.clientX - rect.left) / cellSize);
+  const r = Math.floor(camY + (e.clientY - rect.top) / cellSize);
+  const k = key(r, c);
+  if (document.getElementById("pert-chk").checked) {
+    if (!perturbed) { ghost = new Set(live); perturbed = true; }
+    if (live.has(k)) live.delete(k); else live.add(k);
+  } else {
+    if (live.has(k)) live.delete(k); else live.add(k);
+    ghost = new Set(live); initLive = new Set(live);
+  }
+  updateUI(); draw();
+});
+document.getElementById("cv").addEventListener("wheel", e => {
+  e.preventDefault();
+  cellSize = Math.max(6, Math.min(40, cellSize + (e.deltaY < 0 ? 2 : -2)));
+  draw();
+});
+window.addEventListener("resize", draw);
+loadPreset("n9_hat");
+</script>
+</body>
+</html>

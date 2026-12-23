@@ -1,0 +1,4 @@
+#N glider Winfree PRC Perturbed (dPhi=0)
+#C Pillar 6: phi=1, flip=ins(1,-1), pure=True, delta_phi=0, tau=2.
+x = 4, y = 3, rule = B3/S23
+2obo$2b2o$2bo!

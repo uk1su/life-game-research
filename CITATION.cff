@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this research, code, or RLE dataset, please cite it as below."
+title: "Perturbed Conway's Game of Life: Exact Self-Repair Theorems, Coupled Kinetic Stabilization, and Exhaustive 65,536-Rule Cartography"
+authors:
+  - alias: "uk1su"
+repository-code: "https://github.com/uk1su/life-game-research"
+url: "https://uk1su.github.io/life-game-research/"
+license: MIT
+date-released: "2026-12-23"

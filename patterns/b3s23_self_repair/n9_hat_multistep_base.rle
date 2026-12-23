@@ -1,0 +1,4 @@
+#N Minimal N=9 Multi-Step Self-Repairing Still Life (Hat)
+#C Smallest strict still life in B3/S23 with multi-step dynamic self-repair.
+x = 5, y = 4, rule = B3/S23
+2ob2o$bobo$bobo$2bo!

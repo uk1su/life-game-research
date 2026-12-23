@@ -1,0 +1,4 @@
+#N quadpole Winfree PRC Perturbed (dPhi=1)
+#C Pillar 6: phi=0, flip=ins(3,1), pure=True, delta_phi=1, tau=7.
+x = 7, y = 7, rule = B3/S23
+2o$obo$$b2obo$$4bobo$5b2o!

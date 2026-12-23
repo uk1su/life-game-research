@@ -1,0 +1,4 @@
+#N Minimal N=10 1-Step Insertion-Repair Still Life
+#C Smallest finite strict still life in B3/S23 with active 1-step insertion self-repair (Theorem 3).
+x = 5, y = 4, rule = B3/S23
+2ob2o$2obo$3bo$3b2o!

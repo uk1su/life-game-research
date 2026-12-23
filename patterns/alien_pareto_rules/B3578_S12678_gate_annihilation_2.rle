@@ -1,0 +1,4 @@
+#N B3578/S12678 annihilation Gate
+#C Pillar 7 automated collision gate: annihilation vs ship_90deg
+x = 24, y = 16, rule = B3578/S12678
+20b2o$21b2o$20bo2bo$$$$$$$$$$2bo$obo$2bo$obo!

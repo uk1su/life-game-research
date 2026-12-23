@@ -5,19 +5,32 @@ New-Item -ItemType Directory -Force -Path "$Root\bin" | Out-Null
 $RustC = "$env:USERPROFILE\.cargo\bin\rustc.exe"
 if (-not (Test-Path $RustC)) { $RustC = "rustc" }
 
-foreach ($name in @("pillar1_still_lifes", "pillar2_ecosystem", "pillar3_phase_diagram", "pillar4_rule_universe")) {
+$pillars = @(
+    "pillar1_still_lifes",
+    "pillar2_ecosystem",
+    "pillar3_phase_diagram",
+    "pillar4_rule_universe",
+    "pillar5_theorems_and_n15",
+    "pillar6_oscillators_spaceships",
+    "pillar7_pareto_universes",
+    "pillar8_fss_and_kinetics"
+)
+
+foreach ($name in $pillars) {
     Write-Host "Compiling $name.rs ..."
     & $RustC -C opt-level=3 -C target-cpu=native "$Root\src\$name.rs" -o "$Root\bin\$name.exe"
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 }
 
-Write-Host "Running Pillar 1..4 ..."
-& "$Root\bin\pillar1_still_lifes.exe"
-& "$Root\bin\pillar2_ecosystem.exe"
-& "$Root\bin\pillar3_phase_diagram.exe"
-& "$Root\bin\pillar4_rule_universe.exe"
+foreach ($name in $pillars) {
+    Write-Host "Running $name.exe ..."
+    & "$Root\bin\$name.exe"
+    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+}
 
-Write-Host "Running Python extraction and kinetic synthesis ..."
+Write-Host "Running Python extraction, verification, and plotting ..."
 python "$Root\scripts\extract_special_still_lifes.py"
+python "$Root\scripts\export_and_verify_rles.py"
 python "$Root\scripts\analyze_and_plot.py"
-Write-Host "All pillars reproduced."
+python "$Root\scripts\plot_phase2_and_gifs.py"
+Write-Host "All 8 pillars and verification logs reproduced."

@@ -1,0 +1,4 @@
+#N B38/S2378 eater Gate
+#C Pillar 7 automated collision gate: eater vs ash_1_p1_pop4
+x = 25, y = 20, rule = B38/S2378
+24bo$22b2o$23b2o$$$$$$$$$$$$$$$$2o$2o!
